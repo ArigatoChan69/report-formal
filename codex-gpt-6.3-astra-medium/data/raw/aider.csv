@@ -1,0 +1,6 @@
+model,date,commit_hash,edit_format,test_cases,pass_num_1,pass_num_2,pass_rate_1,pass_rate_2,seconds_per_case,total_cost
+gpt-5 (high),2025-08-23,32faf82,diff,225,117,198,52.0,88.0,194.0,29.0829
+gpt-5 (medium),2025-08-25,32faf82,diff,225,112,195,49.8,86.7,118.7,17.693
+gpt-5 (low),2025-08-25,32faf82,diff,225,97,183,43.1,81.3,62.4,10.3713
+DeepSeek-V3.2-Exp (Reasoner),2025-10-03,cbb5376,diff,225,89,167,39.6,74.2,291.2,1.3045
+DeepSeek-V3.2-Exp (Chat),2025-10-03,cbb5376,diff,225,87,158,38.7,70.2,104.0,0.8756

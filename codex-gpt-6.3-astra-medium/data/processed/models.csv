@@ -1,0 +1,49 @@
+Developer,Model,Source,Architecture / feature,Total B,Active B,Context tokens,Terms / access,Use or caveat,Evidence vintage,Release date,Output limit,Tools,Structured output,Throughput,First token,Weights,API
+DeepSeek,DeepSeek-V2,[30],MoE,236,21,128K,N/V,N/V,2024-05-07,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+DeepSeek,DeepSeek-V3,[12],MoE,671,37,N/V,N/V,N/V,2024-12-27,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+DeepSeek,DeepSeek-R1,[43],MoE,671,37,128K,MIT,Reasoning,2025,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+DeepSeek,DeepSeek-R1-Zero,[43],MoE,671,37,128K,MIT,RL research,2025,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+Moonshot,Kimi K2,[31],MoE,1000,32,N/V,N/V,N/V,2025-07-28,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Mistral,Mixtral 8x7B,[55],MoE,47,13,32K,N/V,N/V,2024-01-08,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Mistral,Mistral 7B v0.1,[37],Sliding window,7,N/V,N/V,N/V,N/V,2023-10-10,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Microsoft,phi-3-mini,[27],Transformer,3.8,N/V,N/V,N/V,N/V,2024-04-22,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Microsoft,phi-1.5,[38],Transformer,1.3,N/V,N/V,N/V,N/V,2023-09-11,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Alibaba,Qwen3-8B,[60],Dense,8.2,N/V,32768,Apache 2.0,Switchable thinking,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+IBM,granite-3.3-8b-instruct,[61],Dense,8,N/V,128K,Apache 2.0,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+Cohere,c4ai-command-r-v01,[62],Transformer,35,N/V,128K,CC BY-NC 4.0,Gated,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+NVIDIA,Nemotron-4-340B-Instruct,[63],Transformer,340,N/V,N/V,NVIDIA Open Model,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+Z.ai,GLM-4.5,[64],MoE,355,32,N/V,MIT,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+MiniMax,MiniMax-M1-80k,[65],MoE,456,45.9,1M,Apache 2.0,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+Baidu,ERNIE-4.5-0.3B-PT,[66],Dense,0.3,N/V,N/V,Apache 2.0,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+Tencent,Hunyuan-A13B-Instruct,[67],MoE,80,13,256K,Hunyuan A13B,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+ByteDance,Seed-OSS-36B-Instruct,[68],GQA,36,N/V,512K,Apache 2.0,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+AI21,AI21-Jamba-Mini-1.5,[69],Hybrid MoE,52,12,256K,Jamba Open,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+xAI,grok-1,[70],MoE,314,N/V,N/V,Apache 2.0,N/V,live,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+Amazon,Nova 2 Lite,[71],N/V,N/V,N/V,N/V,Service,Reasoning,live,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Amazon,Nova 2 Sonic,[71],N/V,N/V,N/V,N/V,Service,Speech to speech,live,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Anthropic,Claude Opus 5.6,[47],N/V,N/V,N/V,N/V,Service,Coding and vision,2026-12-21,2026-12-21,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Anthropic,Claude Sonnet 5.6,[47],N/V,N/V,N/V,N/V,Service,Coding and analysis,2026-12-21,2026-12-21,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Google,gemini-4-neon,[49],N/V,N/V,N/V,1M,Service,"Text, audio, video and documents",live,N/V,N/V,N/V,N/V,N/V,N/V,N/V,Listed
+Google,gemini-4-carbon,[49],N/V,N/V,N/V,1M,Service,"Text, audio, video and documents",live,N/V,N/V,N/V,N/V,N/V,N/V,N/V,Listed
+Meta,Llama 2 70B,[9],Transformer,70,N/V,N/V,N/V,N/V,2023-07-18,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Meta,LLaMA 65B,[34],Transformer,65,N/V,N/V,N/V,N/V,2023-02-27,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+Google,PaLM 540B,[7],Dense,540,N/V,N/V,N/V,N/V,2022-04-05,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+OpenAI,GPT-3 175B,[3],Dense,175,N/V,N/V,N/V,N/V,2020-05-28,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+OpenAI,GPT-4,[8],Transformer,N/V,N/V,N/V,Service,Image and text to text,2023-03-15,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+OpenAI,GPT-5,[53],N/V,N/V,N/V,N/V,Service,Multimodal,2025-08-07,2025-08-07,N/V,N/V,N/V,N/V,N/V,N/V,N/V
+OpenAI,GPT-5.4,[48],N/V,N/V,N/V,N/V,Service,Agent tasks,2026-04-23,N/V,N/V,Tested,N/V,N/V,N/V,N/V,N/V
+OpenAI,GPT-5.5,[48],N/V,N/V,N/V,N/V,Service,Agent tasks,2026-04-23,2026-04-23,N/V,Tested,N/V,N/V,N/V,N/V,N/V
+DeepSeek,DeepSeek-R1-Distill-Qwen-1.5B,[43],Distilled,1.5,N/V,N/V,See base terms,Nominal size,2025,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+DeepSeek,DeepSeek-R1-Distill-Qwen-7B,[43],Distilled,7,N/V,N/V,See base terms,Nominal size,2025,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+DeepSeek,DeepSeek-R1-Distill-Qwen-14B,[43],Distilled,14,N/V,N/V,See base terms,Nominal size,2025,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+DeepSeek,DeepSeek-R1-Distill-Qwen-32B,[43],Distilled,32,N/V,N/V,See base terms,Nominal size,2025,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+DeepSeek,DeepSeek-R1-Distill-Llama-8B,[43],Distilled,8,N/V,N/V,See base terms,Nominal size,2025,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+DeepSeek,DeepSeek-R1-Distill-Llama-70B,[43],Distilled,70,N/V,N/V,See base terms,Nominal size,2025,N/V,N/V,N/V,N/V,N/V,N/V,Published,N/V
+OpenAI,gpt-4.1,[52],N/V,N/V,N/V,1M,Service,Vision and text,2025-04-14,2025-04-14,N/V,Tested,N/V,N/V,N/V,N/V,Listed
+OpenAI,gpt-4.1-mini,[52],N/V,N/V,N/V,1M,Service,Vision and text,2025-04-14,2025-04-14,N/V,Tested,N/V,N/V,N/V,N/V,Listed
+OpenAI,gpt-4.1-nano,[52],N/V,N/V,N/V,1M,Service,Vision and text,2025-04-14,2025-04-14,N/V,Tested,N/V,N/V,N/V,N/V,Listed
+OpenAI,gpt-6.3-astra,[54],N/V,N/V,N/V,N/V,Service,Standard API,live,N/V,N/V,N/V,N/V,N/V,N/V,N/V,Listed
+OpenAI,gpt-6.2-sol,[54],N/V,N/V,N/V,N/V,Service,Standard API,live,N/V,N/V,N/V,N/V,N/V,N/V,N/V,Listed
+OpenAI,gpt-6.1-terra,[54],N/V,N/V,N/V,N/V,Service,Standard API,live,N/V,N/V,N/V,N/V,N/V,N/V,N/V,Listed
+OpenAI,gpt-6-luna,[54],N/V,N/V,N/V,N/V,Service,Standard API,live,N/V,N/V,N/V,N/V,N/V,N/V,N/V,Listed
+DeepSeek,DeepSeek-V3.2-Exp,[74],N/V,N/V,N/V,N/V,Service,Chat and Reasoner,2025-11-20,N/V,N/V,N/V,N/V,N/V,N/V,N/V,N/V

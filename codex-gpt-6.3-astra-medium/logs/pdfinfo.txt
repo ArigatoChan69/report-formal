@@ -1,0 +1,19 @@
+Title:           The Evolution of Artificial Intelligence
+Author:          Muhamad Marzuki
+Creator:         Writer
+Producer:        LibreOffice 26.8.3.1 (X86_64)
+CreationDate:    Sat Dec 26 16:13:42 2026 UTC
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           56
+Encrypted:       no
+Page size:       595.304 x 841.89 pts (A4)
+Page rot:        0
+File size:       2351565 bytes
+Optimized:       no
+PDF version:     1.7

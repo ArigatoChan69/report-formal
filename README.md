@@ -1,81 +1,46 @@
-# PROJECT ATLAS — The Evolution of Artificial Intelligence (2017–2026)
+# Project Atlas · The Evolution of Artificial Intelligence
 
-![Cover Artwork](assets/illustrations/cover_artwork.png)
+**2017–2026** · Prepared by **Muhamad Marzuki** · Research cut-off **26 December 2026**
 
-> **A Global Comparative Study of Frontier AI Models, Computational Performance, Economic Impact and Technological Progress**  
-> **Prepared by:** Muhamad Marzuki  
-> **Edition:** First Edition (December 2026)  
-> **Verified Research Cut-off Date:** 26 December 2026  
+Two editions of the same research brief explore frontier AI models, computational performance, economics and technological progress. Select a cover to read the corresponding report.
 
----
+| Gemini · Neon (Medium) | Codex · GPT-6.3 Astra (Medium) |
+| :---: | :---: |
+| [<img src="covers/gemini-neon-medium.png" width="330" alt="Gemini Neon (Medium) report cover">](gemini-neon-medium/output/AI_Research_Report.pdf) | [<img src="covers/codex-gpt-6.3-astra-medium.png" width="330" alt="Codex with GPT-6.3 Astra (Medium) report cover">](codex-gpt-6.3-astra-medium/output/AI_Research_Report.pdf) |
+| **[Read the 65-page report](gemini-neon-medium/output/AI_Research_Report.pdf)** · [Preview 8 pages](gemini-neon-medium/output/Report_Preview.pdf) | **[Read the 56-page report](codex-gpt-6.3-astra-medium/output/AI_Research_Report.pdf)** · [Preview 10 pages](codex-gpt-6.3-astra-medium/output/Report_Preview.pdf) |
+| [Gemini source and build guide](gemini-neon-medium/) | [Codex source and build guide](codex-gpt-6.3-astra-medium/) |
 
-## Production & Model Attribution
+## What's in each edition
 
-This publication—including its verified research collection, programmatic data analysis, 23 original charts and vector diagrams, native LibreOffice Writer (`.odt`/`.pdf`/`.docx`) document engineering, 18-worksheet Calc/Excel database, and automated quality assurance pipeline—was produced autonomously using **Gemini Neon (Medium)**.
+| Coverage | Gemini Neon (Medium) | Codex GPT-6.3 Astra (Medium) |
+| :--- | ---: | ---: |
+| Report pages | 65 | 56 |
+| Models catalogued | 42 | 48 |
+| Benchmark suites with scores | 15 | 24 |
+| Recorded observations | 66 | 98 |
+| Sources listed | 45 | 74 |
 
----
+The counts describe each edition’s coverage. Each uses its own sources, evaluation protocols and exchange-rate date. Check the relevant workbook before comparing scores or costs.
 
-## Key Highlights
+## Files by edition
 
-- **65-Page Formal A4 Publication** (17,891 words, 113 PDF bookmarks, Roman front matter + Arabic chapters + Landscape appendices, 0 blank pages, 0 geometry overflows).
-- **42 Verified AI Models** across 13 developers (OpenAI, Anthropic, Google DeepMind, DeepSeek, Meta, Alibaba Qwen, Mistral AI, xAI, Moonshot AI, Microsoft, Amazon, Cohere, Google Brain).
-- **66 Protocol-Separated Benchmark Observations** across 15 suites (GPQA Diamond, Humanity's Last Exam, ARC-AGI-2, AIME 2024/2025, MATH-500, SWE-bench Verified, MMMU-Pro, OSWorld-Verified, SimpleQA Verified, RULER, LMArena Elo, Artificial Analysis v5.1).
-- **Verified API Economics in USD & MYR** converted at the Bank Negara Malaysia (BNM) official reference rate of **4.1515 MYR/USD** (24 December 2026).
-- **23 Original Visualisations** (18 charts + 4 technical vector diagrams + procedural SVG cover) in SVG & 300 DPI PNG with separate chart data tables.
-- **45 Audited Primary References** in IEEE format (100% cited in-text, 0 uncited).
+| File | Gemini Neon (Medium) | Codex GPT-6.3 Astra (Medium) |
+| :--- | :--- | :--- |
+| Full report | [PDF](gemini-neon-medium/output/AI_Research_Report.pdf) · [ODT](gemini-neon-medium/output/AI_Research_Report.odt) · [DOCX](gemini-neon-medium/output/AI_Research_Report.docx) | [PDF](codex-gpt-6.3-astra-medium/output/AI_Research_Report.pdf) · [ODT](codex-gpt-6.3-astra-medium/output/AI_Research_Report.odt) · [DOCX](codex-gpt-6.3-astra-medium/output/AI_Research_Report.docx) |
+| Preview | [PDF](gemini-neon-medium/output/Report_Preview.pdf) | [PDF](codex-gpt-6.3-astra-medium/output/Report_Preview.pdf) |
+| Benchmark database | [ODS](gemini-neon-medium/output/AI_Benchmark_Database.ods) · [XLSX](gemini-neon-medium/output/AI_Benchmark_Database.xlsx) · [CSV](gemini-neon-medium/output/AI_Benchmark_Database.csv) | [ODS](codex-gpt-6.3-astra-medium/output/AI_Benchmark_Database.ods) · [XLSX](codex-gpt-6.3-astra-medium/output/AI_Benchmark_Database.xlsx) · [CSV](codex-gpt-6.3-astra-medium/output/AI_Benchmark_Database.csv) |
+| Source register | [CSV](gemini-neon-medium/output/Research_Sources.csv) | [CSV](codex-gpt-6.3-astra-medium/output/Research_Sources.csv) |
+| Quality assurance | [MD](gemini-neon-medium/output/Quality_Assurance_Report.md) | [MD](codex-gpt-6.3-astra-medium/output/Quality_Assurance_Report.md) |
+| Source archive | [ZIP](gemini-neon-medium/output/PROJECT_ATLAS_Source_Code.zip) | [ZIP](codex-gpt-6.3-astra-medium/output/PROJECT_ATLAS_Source_Code.zip) |
+| Checksums | [TXT](gemini-neon-medium/output/SHA256SUMS.txt) | [TXT](codex-gpt-6.3-astra-medium/output/SHA256SUMS.txt) |
 
----
+## Reproduce or verify
 
-## Final Deliverables (`output/`)
+Start in the [Gemini folder](gemini-neon-medium/README.md) or the [Codex folder](codex-gpt-6.3-astra-medium/README.md) and follow its installation instructions. Each folder has its own build script, data and outputs.
 
-| Deliverable | Description |
-|---|---|
-| [`output/AI_Research_Report.pdf`](output/AI_Research_Report.pdf) | Print-ready 65-page A4 technical research publication |
-| [`output/AI_Research_Report.odt`](output/AI_Research_Report.odt) | Native editable LibreOffice Writer master document |
-| [`output/AI_Research_Report.docx`](output/AI_Research_Report.docx) | Editable Microsoft Word-compatible export |
-| [`output/Report_Preview.pdf`](output/Report_Preview.pdf) | Concise 8-page representative preview (cover, executive summary, key charts & conclusions) |
-| [`output/AI_Benchmark_Database.ods`](output/AI_Benchmark_Database.ods) | Native 18-worksheet OpenDocument Spreadsheet database |
-| [`output/AI_Benchmark_Database.xlsx`](output/AI_Benchmark_Database.xlsx) | 18-worksheet Excel-compatible workbook with interactive USD/MYR Cost Calculator |
-| [`output/AI_Benchmark_Database.csv`](output/AI_Benchmark_Database.csv) | Machine-readable benchmark observations |
-| [`output/Research_Sources.csv`](output/Research_Sources.csv) | Complete 45-source verified register |
-| [`output/Quality_Assurance_Report.md`](output/Quality_Assurance_Report.md) | Automated data, PDF geometry, citation & spreadsheet QA audit |
-| [`output/PROJECT_ATLAS_Source_Code.zip`](output/PROJECT_ATLAS_Source_Code.zip) | Complete packaged reproducible source archive |
-| [`output/SHA256SUMS.txt`](output/SHA256SUMS.txt) | Cryptographic SHA-256 checksums for all deliverables |
-
----
-
-## Repository Structure
-
-```text
-.
-├── README.md
-├── build.sh                  # One-command offline build + pytest verification
-├── run_pipeline.py           # Modular CLI (--all, --offline, --charts, --report, --workbook, --export, --qa)
-├── config.yaml               # Editorial design system, FX rate, workload & energy parameters
-├── requirements.txt          # Python dependencies
-├── research/                 # Verified source register (CSV, BibTeX), methodology & evidence register
-├── data/                     # Raw, cleaned and processed datasets + chart source CSVs
-├── scripts/                  # Modular Python scripts for collection, validation, charts, ODT, XLSX/ODS & QA
-├── assets/                   # Original charts, vector diagrams & procedural cover artwork (SVG + 300 DPI PNG)
-├── content/                  # Executive summary, Chapters 1–12 and Appendices A–F
-├── tests/                    # Automated pytest integrity suite
-└── output/                   # All final publication deliverables and SHA-256 checksums
-```
-
----
-
-## Reproducibility
+To verify both sets of published files from the repository root on Linux, run
 
 ```bash
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-bash build.sh
+(cd gemini-neon-medium/output && sha256sum -c SHA256SUMS.txt)
+(cd codex-gpt-6.3-astra-medium/output && sha256sum -c SHA256SUMS.txt)
 ```
-
-Or run individual stages via `python3 run_pipeline.py --all --offline`.
-
----
-
-## Data Integrity & Licensing Notes
-
-All primary data are paraphrased and cited in IEEE format (`[1]`–`[45]`) with direct URLs and access dates (`2026-12-26`). Missing values are coded strictly as `N/A` (not applicable), `N/D` (not disclosed), or `N/V` (not independently verified) and are never substituted with zero.

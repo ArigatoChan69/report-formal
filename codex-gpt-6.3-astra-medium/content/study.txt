@@ -1,0 +1,269 @@
+#Introduction
+>An engineering test for progress
+An assistant reads an inverter specification, extracts a current limit and recommends a cable. Three things can go wrong even when the number is copied perfectly. The document may describe a different revision, the value may refer to a transient condition, or the installation may require a correction factor. A benchmark that rewards transcription will miss every one of these failures.
+:Questions that change a decision
+Which abilities have improved under a stable test? What does it cost to deploy them? Who checks the result when a plausible answer can cause harm? These questions connect the development of language models to the practical concerns of students, engineers and organisations in Malaysia.
+@scope
+:Unit of analysis
+A model identifier names only part of the system. A search index determines which evidence it sees. A tool determines what it can change. A reviewer decides whether the change is acceptable. Findings about the combined system travel poorly when any of these elements changes [21], [24], [40].
+This study follows the chain from a published score to a deployment decision. The recurring test is whether an improvement survives contact with a real constraint, such as a fixed memory budget, an unfamiliar drawing or a required approval.
+>What enters the evidence base
+The research window runs from the Transformer paper to 26 December 2026. The catalogue is purposive. It includes historical anchors, documented hosted services and downloadable checkpoints at several scales. A model may enter the catalogue without qualifying for a performance comparison.
+:Collection and reconciliation
+Abstract records establish publication dates and architectural claims. Developer cards identify checkpoints and licences. Evaluation tables provide scores, while price schedules and economic series supply the inputs to calculated examples. The source register links these records by numerical identifier.
+@evidence
+:What the sample leaves out
+Marketing names can persist through a change of weights. The register keeps the publisher’s label when a dated endpoint is unavailable. A missing evaluation date stays unknown even when a release announcement is dated. A short-lived endpoint may have disappeared by the time a reader repeats the study.
+The sample favours public, English-language documentation. Evidence about Malay technical vocabulary, local languages and regional service latency remains too thin for a regional quality ranking. A local acceptance test is therefore part of the recommendations.
+#The evolution of artificial intelligence
+>From rules to learned representations
+A rule-based system can encode a decision explicitly. A statistical learner estimates a mapping from examples. Deep networks extend this idea by learning intermediate representations as well as a final prediction. Engineers still use rules where requirements are exact, even when a learned system handles the surrounding language.
+:Why attention mattered
+The Transformer let positions exchange information through attention without processing a training sequence one recurrent step at a time [1]. BERT used bidirectional context for representation learning [2]. RoBERTa demonstrated how much the training recipe could change results even within the same broad architecture [35].
+@early
+:From features to instructions
+GPT-3 made it practical to study task adaptation through examples supplied in a prompt [3]. A model could infer the expected format from demonstrations while its weights stayed fixed. This convenience also made the wording and order of examples part of the experiment.
+Contrastive image–text training offered another route to reuse. A shared representation could match a picture with candidate descriptions [36]. Matching an image and explaining a labelled engineering drawing remain different operations.
+>When the model began to act
+Instruction tuning brought model behaviour closer to the requests people actually make [6]. PaLM explored scale [7], while OPT and LLaMA broadened access to model research [33], [34]. These developments changed who could run experiments and what counted as a useful result.
+@late
+:Changing the boundary of a task
+GPT-4 and Gemini documented combinations of language and visual input [8], [10]. Later releases expanded context and tool use. The GPT-4.1 report, for instance, includes both graph traversal in a long prompt and interaction with a simulated customer [52]. Each calls for a different measure of success.
+The late-period announcements give more prominent roles to sustained work, software migration and design [47], [59]. Such reports can identify promising tasks for a trial. They cannot establish how often a system will recover from a failed action on an unfamiliar company network.
+Publication dates above identify public evidence. They do not establish the first private training run, the first customer deployment or the date on which every region obtained access.
+#How modern AI works
+>How a token acquires context
+A tokeniser breaks a string into units from a vocabulary. An embedding table turns their identifiers into vectors. Position information lets the network distinguish identical words at different points in a sequence. A rare part number can occupy several tokens, which affects both cost and the opportunity for copying errors.
+@attention
+:One operation inside a block
+Each head projects hidden states into queries, keys and values. The dot product between a query and a key measures compatibility. Scaling by the square root of the key dimension moderates the logits. A causal mask excludes later positions before softmax normalises the remaining weights [1].
+The weighted sum of values enters a projection. Residual paths carry earlier information around the attention and feed-forward operations. Multiple layers let a reference such as “that circuit” draw on progressively richer context. A large attention weight alone cannot explain the final decision.
+At inference a decoder chooses a token from the resulting distribution and continues. A cache of past keys and values saves repeated work, while its memory cost rises with the sequence and the number of concurrent requests.
+>What training changes
+Pre-training adjusts weights to reduce prediction error across many examples. Supervised fine-tuning then illustrates desired behaviour through selected input and response pairs. Preference learning can use judgements between alternatives to train a reward signal [6]. A reward for a convincing answer may still favour a polished mistake.
+@training
+:Where extra computation goes
+Reasoning systems can spend more computation after the prompt arrives. One route generates longer intermediate work. Another samples candidate solutions and uses an external check. Both change the cost and latency of the task. A verifier that runs a unit test provides a different signal from a model rereading its own text [58].
+DeepSeek describes reinforcement learning in R1-Zero and additional stages in R1 [13]. Its distilled models learn from generated solutions. A smaller student may reproduce a solution strategy without acquiring every capability of the teacher.
+A useful experiment fixes the model and changes only the inference allowance. Keep the entire distribution of completion times, including timeouts. A budget that improves the mean score can also create a queue too long for interactive work.
+>Routing, retrieval and external tools
+Dense feed-forward layers apply the same learned transformation to each token. A mixture of experts uses a router to choose a subset of specialised blocks. A shared path may still process every token. Routing can reduce arithmetic relative to a dense model of similar total size, at the expense of communication and uneven load [5], [55].
+@routing
+:Changing the evidence without retraining
+Retrieval-augmented generation searches an external collection and places selected passages in context [4]. In a maintenance archive, filter first by site, asset and approved revision. Search can then rank passages within the permitted set. A convincing quotation from a superseded manual is still the wrong evidence.
+A tool call adds another boundary. The model may propose a database query, but the application must validate its arguments and permissions. A deterministic calculator should perform the arithmetic. Save the inputs, units and returned value alongside the generated explanation.
+Retrieval, routing and tool use solve different problems. The first changes the supplied evidence, the second changes internal computation and the third gives the system a way to observe or affect its environment.
+#Global AI model landscape
+>Access shapes the experiment
+A hosted API can expose a capable system without disclosing its weights. A downloadable model gives operators more control over versioning, quantisation and data location. Neither route guarantees a stable experiment. Providers can update services, while a local runtime can change numerical behaviour after an upgrade.
+@hosted
+:What a release establishes
+Anthropic announced Opus 5.6 and Sonnet 5.6 on 21 December 2026 [47]. Google lists Gemini 4 Neon with document, image, video, audio and text inputs [49]. Amazon distinguishes a general reasoning offering from a speech-to-speech model [71]. A product comparison must first establish whether a service accepts the required input directly or relies on a transcription layer.
+OpenAI’s Astra release includes software migration results [59]. The associated price sheet separates context tiers [54]. Combining these sources is useful for planning, although the token mix of a benchmark cannot be recovered from a posted rate.
+A procurement record should include a response sample, endpoint identifier, region and date. An application subscription alone identifies none of the inference settings used to obtain a result.
+>How much of a model runs?
+Total parameters help estimate storage. Active parameters describe how many participate for a given token under the publisher’s counting convention. Different treatments of shared layers and embeddings complicate fine distinctions between models.
+@active
+:Why memory remains a constraint
+DeepSeek-V3 reports 671 billion parameters with 37 billion active for a token [12]. Kimi K2 reports a trillion total and 32 billion active [31]. Their ordering reverses depending on the measure. The larger pool can demand more storage even when the selected computation touches fewer weights.
+Consider an idealised four-bit representation of V3. Storing every weight once takes about 335.5 decimal GB before scales, caches, routing buffers and runtime allocations. Dividing active parameters by two would omit experts needed by later tokens. Offloading can reduce resident accelerator memory while adding transfers.
+A capacity plan should include interconnect measurements under realistic batching. A lightly loaded expert on one device can leave another device waiting, even when aggregate arithmetic capacity looks ample.
+>Smaller models and local control
+Size is a practical design choice when the job is bounded. A local assistant that assigns maintenance notes to a controlled vocabulary may need fast start-up, consistent formatting and a way to reject unknown cases. Broad knowledge matters less if every label has an approved definition.
+@local
+:Licence and runtime are separate checks
+The Qwen3-8B card distinguishes its native window from an extended setting using position scaling [60]. Record the configuration actually tested. On a constrained machine, compare peak resident memory with an ordinary workload and then with a long prompt and several users.
+Llama 3, Gemma and Qwen3 illustrate different approaches to distributing model families [11], [29], [14]. Granite provides another candidate for a local trial [61]. Cohere’s cited Command R checkpoint carries non-commercial terms and an access condition [62]. An open download, a permissive weight licence and a fully reproducible training process are separate claims.
+The regional catalogue also includes hybrid architectures and specialised reasoning models [64], [65], [69]. State-space research offers alternatives to full attention [41]. Architecture can suggest what to measure, but the deciding evidence is a successful run on the intended hardware.
+#Benchmark methodology
+>Keep the experimental unit intact
+A benchmark name rarely identifies a complete experiment. Record the split, prompt, tools, number of attempts, scoring rule and model version. An evaluation that permits a shell measures a different system from one that accepts only a text response. Even a change of simulated user can alter the difficulty of a service task.
+@protocol
+:Reading the panels
+Only observations within the same source panel, suite and metric are candidates for comparison. The numerical appendix keeps those boundaries visible. When the publication leaves the agent framework unresolved, the figures describe reported runs without assigning a model rank.
+For sampled problems, pass@1 estimates the chance that one draw succeeds. Consensus chooses an answer by agreement among several draws. Pass@k instead asks whether at least one of k draws succeeds [26]. Even identical responses can give different credit under these rules.
+The workbook retains the source scale. A percentage point on a multiple-choice examination has no fixed exchange rate into a percentage point on repository repair. There is consequently no weighted overall index.
+>How a leaderboard can mislead
+A public test can influence training through copied questions, worked solutions or repeated developer selection. Holding out newer problems reduces some exposure but changes the difficulty distribution. LiveCodeBench makes time relevant to interpretation [20]. A release with an undocumented problem window cannot establish a historical trend.
+@threats
+:Uncertainty beyond sampling
+On a fixed set of independent binary items, sampling error depends on the item count and success rate. Related questions, repeated attempts and a common judge violate simple independence assumptions. Repeated generations for one question do not supply new questions.
+The source tables seldom establish the effective sample size for each run. We retain the reported precision and leave unverified confidence intervals blank in substance, marked N/V. Small differences should be treated as hypotheses for a paired retest using the same items.
+An evaluator can publish failures as well as averages. Group them by missing knowledge, misunderstood instruction, tool error and scoring dispute. The distinction helps determine whether to change the model, the workflow or the test [39], [40].
+#Comparative AI performance
+>Knowledge and scientific reasoning
+MMLU samples subject knowledge through multiple-choice questions [15]. MMLU-Pro changes the challenge by increasing the demands on reasoning and the range of candidate answers [16]. GPQA instead draws on expert-written science questions [17]. Similar percentages across these tests can arise from very different skills.
+@gpqa
+:Reading a narrow lead
+In the distilled panel, the Llama-70B student has the highest reported GPQA Diamond pass@1. The Qwen-32B student is the nearest alternative in this set. Training histories and base models differ. The table cannot isolate an effect of parameter count or identify which internal strategy produced a correct answer.
+On MMLU-Pro, the separate main R1 table gives R1 an exact-match score of 84.0% and V3 a score of 75.9% [43]. The corresponding MMLU metric uses pass@1. Keep both measures beside their labels.
+A harder examination such as Humanity’s Last Exam can extend the range of questions [42]. It still needs a documented tool policy and a stable answer key before it can anchor a procurement test.
+>Mathematics and the price of retries
+On AIME 2024, the strongest single-draw result among the six students belongs to Qwen-32B. The consensus result favours Llama-70B [43]. This reversal is a practical reason to specify how many attempts the user can afford before selecting a model.
+@aime
+:What consensus buys
+Multiple attempts can recover a correct answer when errors are dispersed and the correct reasoning recurs. If a prompt induces the same misconception every time, agreement may reinforce it. Consensus also requires an answer format that can be grouped reliably. Equivalent algebraic expressions need a suitable equivalence check.
+The smaller Qwen student at 7B ties the 32B variant on the published consensus measure. Their single-draw results differ considerably. A student using a single interactive response should give priority to the latter condition.
+On MATH-500 the top results cluster above 94% [43]. Little room remains for movement at the upper end. For a mathematics tutor, supplement final-answer grading with a check of units, assumptions and the first erroneous step.
+>Code generation and repository repair
+A function can pass tests in isolation yet conflict with a repository’s design. HumanEval established a compact format for checking generated code [26]. LiveCodeBench draws on newer programming tasks [20]. SWE-bench asks a system to work with an existing repository and issue description [21].
+@code
+:What the test harness contributes
+The two larger students at the top of this panel are separated by less than one percentage point. Without paired outcomes, a claim of reliable superiority would be weak. A team with a memory constraint has a good reason to evaluate the smaller of them first.
+The main DeepSeek table reports 49.2% resolved for R1 on SWE-bench Verified [43]. Tool access, search strategy and retry policy can all influence that number. We do not use it to rank against another laboratory’s patching system.
+A local trial should start from an untouched checkout, apply the proposed patch and execute hidden regression tests. Track the reviewer’s minutes and count a reopened issue against the original attempt. Otherwise fast drafts can appear to save time while moving work downstream.
+>What an independent run adds
+Aider publishes the test count, editing format, elapsed time and cost alongside the score. Its polyglot test covers 225 Exercism problems across six programming languages [74]. We selected runs that share the diff format and a common code revision within each model family.
+@independent
+:Reading time and quality together
+For GPT-5, moving from medium to high effort adds three passing exercises in the second-stage result. Mean seconds per case rise from 118.7 to 194.0. A deadline may therefore favour medium effort even though the highest final pass rate belongs to high effort.
+In the separate DeepSeek-V3.2-Exp runs, Reasoner passes 167 cases against Chat’s 158. The recorded time per case rises from 104.0 to 291.2 seconds. These figures include the editing workflow. They cannot be interpreted as time to first token or raw decoding speed.
+Both groups use Aider’s tests, but their commits differ. The evidence supports comparisons between settings within each group. A cross-provider ranking would need a common checkout and a comparable service environment.
+>Vision depends on the question
+A multimodal model can exploit text clues even when it ignores the picture. MMMU combines subject expertise with visual interpretation [22]. MathVista also requires mathematical processing. An engineering trial should include questions whose answers genuinely change when the diagram changes.
+@vision
+:Two different selections
+The full GPT-4.1 leads the family on the displayed MMMU results. On MathVista the mini variant has a slightly higher published value [52]. The differences are small enough that an evaluator should examine the items before paying for a larger model solely for vision.
+A useful test pairs the same circuit drawing with a revised copy. Move one connection while keeping the surrounding prose unchanged. Ask which conductor supplies the load and require a reference to the junction. A stable answer after the circuit changes reveals a failure that ordinary text questions can hide.
+Chart reading deserves its own error categories. Misreading the legend, reversing an axis and performing incorrect arithmetic require different remedies. Preserve the input image at its original resolution so a reviewer can reproduce the error.
+>Context length and usable memory
+A context limit is an admission rule. It says how much input a service will accept under stated conditions. It gives little assurance about retrieving the correct clause when a document contains several similar amendments [23], [28].
+@context
+:What the long prompt tests
+The two-needle MRCR task asks the model to disambiguate similar requests in a conversation. The full GPT-4.1 has the strongest reported score at the million-token condition in this family [52]. Graphwalks adds another problem by requiring relationships to be followed across separated pieces of text.
+A retrieval service can help by narrowing the evidence, although a bad filter can discard the decisive paragraph. Compare the full document, the retrieved passages and an expert-selected excerpt on the same questions. If the excerpt succeeds and retrieval fails, inspect the search stage first.
+For design assurance, include revoked procedures alongside current ones. Require the model to quote the revision and effective date. Scoring only the answer can conceal reliance on an obsolete instruction that happened to produce the same result.
+>Agents and computer use
+A desktop benchmark can check the final state of a system after a sequence of actions [24]. A browser task may instead reward finding a fact. A terminal exercise can execute tests. Each changes what counts as failure and how many chances an agent has to recover.
+@agents
+:Where the comparisons stop
+OpenAI reports 78.7% on OSWorld-Verified for GPT-5.5 in its research environment [48]. The later Astra publication reports a Terminal-Bench 4.1 result [59]. A line between that value and Terminal-Bench 2.0 would confound a model change with a change of test.
+In the GPT-4.1 report, the airline and retail tasks use simulated customers. The authors average five runs and also describe a different user model [52]. The appendix uses the primary figures only. Customer simulation can shift the burden of clarification between the agent and its interlocutor.
+Before granting write access, run the agent against a copy of the workflow. Count unnecessary actions, permission requests, unrecovered errors and successful reversals. A correct final screen can conceal an unacceptable intermediate action.
+>Factuality and human preference
+A correct response on a short factual question is a narrower achievement than producing an attractive, useful explanation. SimpleQA targets short-form factual accuracy [18]. IFEval checks compliance with verifiable instructions [19]. A system may satisfy the requested format while inventing the underlying fact.
+@facts
+:Different winners for different checks
+The R1 table places R1 ahead of V3 on SimpleQA and behind it on both C-SimpleQA and strict prompt compliance [43]. These are separate tests. Differences in question selection and language prevent attributing the reversal to language alone. A percentage of correct answers also leaves refusals and wrong answers mixed in the remainder.
+Arena voting captures a person’s preference between responses [25]. Automated judges can introduce position and verbosity effects [39]. Randomise response order, remove model names and let reviewers mark both answers unacceptable.
+For research work, record the claim, source passage and the judgement of entailment. A citation earns credit only if the source supports the specific statement and refers to the right period. This makes false precision visible even in a fluent answer.
+#AI economics and cost efficiency
+>What the posted rate covers
+An API invoice depends on input, output, cache policy and service tier. A consumer plan instead buys access under a product’s usage rules. Dividing a subscription fee by an assumed token allowance can give a misleading procurement figure.
+@rates
+:Comparing generations
+At launch in April 2025, GPT-4.1 cost USD 2 per million fresh input tokens and USD 8 per million output tokens [52]. Those rates remain useful for reconstructing an old budget. They should not be used as a quotation for a new service.
+The December 2026 standard schedule uses a short tier through 272,000 input tokens per request, including cached tokens, for the four models shown. Above that boundary the long rate applies to all tokens in the request [54]. Splitting a monthly total into individual requests is therefore essential.
+A high output rate matters most when the system generates long solutions. Budget for all billable reasoning within the output count once. Explicit cache writes, tool calls, taxes and premium service charges require separate entries if applicable.
+>Six illustrative monthly budgets
+These examples use standard short requests, fresh input and no additional charges. They assume USD 1 buys MYR 4.1820, the Federal Reserve observation for 18 December 2026 [46]. This is a dated conversion for comparison. Actual card settlement and bank fees vary.
+@budgets
+:Where money can be saved
+In the developer case, fresh input and output each contribute USD 80 on Astra. If half the input qualifies for ordinary cache reads at USD 0.40 per million, the bill falls from USD 160 to USD 122 [54]. A further million charged output tokens would add USD 40, more than cancelling that saving.
+If all the developer volume instead comprised eligible long requests without hits, it would cost USD 280. The calculator treats each tier separately. Run it once for each tier in a mixed workload, then add the bills.
+For a student, limiting repeated uploads may be easier than estimating how many tokens a reasoning task will consume. Start with a small monthly cap and a log of completed assignments, including checks performed independently.
+>What counts as an economical result?
+The cheapest listed rate in the selected short tier belongs to Luna [54]. Whether it is the cheapest route to a correct drawing review depends on the number of rejected responses and the engineer’s checking time. No compatible billing and acceptance logs were available for these workloads.
+@cache
+:Measuring the denominator
+For a pilot, divide total attributable spending across all attempts by the number of accepted tasks. Include failed attempts, paid reviews and tool charges. When no item passes, the ratio is undefined. A benchmark score from a separate experiment cannot supply the missing denominator.
+Local hosting changes the calculation. Depreciation, idle power, redundancy and support continue when requests stop. Estimate the break-even volume by dividing fixed monthly cost by the positive difference between hosted and local variable cost per equivalent accepted job.
+If demand is intermittent, queueing and peak capacity can dominate the average. Log time to first token separately from generation throughput. A fast stream offers little relief if a user has already waited through a long queue.
+>What a passing exercise cost
+The Aider records allow a narrower cost comparison than a monthly estimate. Divide the reported spend for the entire run by its second-stage passes. Failed attempts remain in the numerator. The result describes the benchmark’s recorded model expenditure and excludes human labour [74].
+@perpass
+:Marginal cost of a stricter target
+For GPT-5, moving from low to medium effort adds twelve passes for about USD 7.32 in further expenditure. Moving from medium to high adds only three for about USD 11.39. The latter step costs about USD 3.80 per additional net pass. This is a difference between run totals. It does not identify which individual exercises improved.
+For DeepSeek-V3.2-Exp, Chat costs less per pass than Reasoner within its October runs. A different mix of difficult tasks could reverse the choice if the cost of an unresolved problem were high.
+The figures are historical, use different commits between groups and omit review time. Applying them to a current production backlog would require a new trial. An exercise passing tests is a narrower outcome than an issue closed without regression.
+#Computing infrastructure and energy
+>Memory, compute and communication
+CPUs coordinate operating systems and irregular control flow. GPUs execute many parallel arithmetic operations. Dedicated accelerators such as Google’s TPU organise computation and communication around tensor workloads [32]. Useful throughput depends on how quickly data can reach the arithmetic units.
+@memory
+:Capacity is only one limit
+NVIDIA lists peak memory bandwidth of 3.35 TB/s for H100 SXM and 3.9 TB/s for H100 NVL [45]. AMD lists a theoretical peak of 5.3 TB/s for MI300X [73]. Application bandwidth depends on access patterns, data layout and software. The memory capacities in the figure cannot predict tokens per second.
+Training stores intermediate activations, gradients and optimiser state. Serving retains weights and the evolving context of active requests. Batching can reuse weights, but a longer queue can worsen response time. Distributed systems also move data between devices.
+Compare accelerators with the same precision, context distribution and latency target. Measure power at the agreed boundary during the test. A thermal design rating is useful for equipment selection but cannot establish an annual electricity bill.
+>From a power reading to annual energy
+A watt is a rate of energy transfer. A kilowatt, megawatt and gigawatt correspond to successive factors of a thousand. A kilowatt-hour is energy delivered at one kilowatt for an hour. One MWh equals a thousand kWh, and a TWh equals a million MWh.
+@power
+:Worked facility example
+Power usage effectiveness, or PUE, equals total facility energy divided by IT equipment energy over the same interval. Consider a hypothetical site with 10 MW of IT capacity. Assume average IT demand of 65% of capacity, including idle draw, a PUE of 1.35 and 8,760 operating hours.
+=10 MW × 0.65 × 1.35 = 8.775 MW average facility demand
+=8.775 MW × 8,760 h = 76,869 MWh per year
+The difference between facility and IT demand covers cooling, power conversion and other overheads. This calculation uses the mean electrical load fraction. Processor utilisation is a different quantity because idle servers still draw power.
+For a site with seasonal cooling loads, integrate metered demand by interval. An annual average of hourly PUE ratios can mislead when the highest ratios occur during the lightest IT load.
+>Efficiency and growth can coexist
+The IEA estimated that data centres used about 415 TWh worldwide in 2024. Its 2025 Base Case projects about 945 TWh in 2030 [44]. These figures cover all data-centre workloads. The projection reflects an earlier modelling vintage and should not be treated as a measured outcome.
+@sensitivity
+:How to interpret the envelope
+Holding average IT demand at 6.5 MW, moving from PUE 1.55 to 1.15 saves 22,776 MWh each year in this illustration. Yet the high-load case at the lower PUE still draws more electricity than the low-load case at the worse PUE. Efficiency and total consumption answer different planning questions.
+Cooling choices also move costs between electricity, water and capital equipment. Evaluate local wet-bulb conditions and water availability before applying a design from another climate. Include backup systems in the boundary.
+A renewable contract can match annual consumption while leaving evening demand exposed. Compare interval load with renewable output, storage and firm supply. Carbon accounting requires an explicit emissions factor and location, neither of which follows from PUE alone.
+#Industrial and economic impact
+>Productivity belongs to the workflow
+Stanford’s 2026 summary reports organisational AI adoption of 88% [50]. That measure tells us about use. A business case needs evidence about completed work, its quality and the resources consumed.
+@trial
+:How a helpful tool can cost time
+The randomised study involved experienced contributors in repositories they already knew [57]. Reading generated patches, correcting small deviations and waiting for a response can all consume time. These are plausible mechanisms to investigate. The reported effect should not be transferred mechanically to novices or later systems.
+Task exposure estimates address which occupational activities might change [56]. They cannot directly predict jobs lost. A role can combine routine drafting with negotiation, liability and local knowledge. Reducing time on one activity may move the bottleneck to review.
+An employer can randomise eligible tickets within difficulty bands, log the model version and agree completion criteria before starting. Track defects after acceptance. If saving time on drafts increases rework, the relevant outcome is total labour across the lifecycle.
+>Electrical engineering in practice
+Consider a rooftop solar photovoltaic project. An assistant could extract roof dimensions, inverter limits and shading notes into a draft design record. A deterministic design tool should calculate the string voltage envelope and check constraints. An engineer should reconcile the record with drawings and site observations.
+@engineering
+:Separating forecasting from control
+For load forecasting, use time-ordered validation. Inputs must have been available at the forecast origin, including the actual vintage of the weather forecast. Compare against a seasonal baseline and report peak underestimation separately from average error.
+For predictive maintenance, an alert that correctly identifies an eventual fault may arrive too late to schedule a visit. Record usable warning time, unnecessary call-outs and missed failures. In manufacturing, measure the cost of stopping a healthy line as well as the cost of downtime.
+A smart-grid assistant can explain an optimisation result and prepare a switching note. Keep switching authority with authorised operators and preserve protection settings outside the language model’s control. The valuable output may be an auditable engineering record.
+>Malaysia in regional perspective
+Microsoft estimates that the share of Malaysia’s working-age population using generative AI rose from 18.3% to 19.7% between the halves of 2025 [72]. The change is 1.4 percentage points. The measure combines telemetry with adjustments and may miss activity outside the observed ecosystem.
+@region
+:Two different demands on infrastructure
+The IEA’s 2025 outlook identifies Singapore and southern Malaysia as a regional data-centre hub [44]. A facility may serve overseas demand. Local electricity use and domestic AI adoption can therefore move at different rates. A regional plan needs both grid connection evidence and evidence of useful local applications.
+In education, assess whether students can defend a calculation after assistance is removed. In healthcare research, compare extracted study endpoints with the protocol and require independent review. In financial services, test document classification against labelled cases before allowing it to influence case handling.
+For Malaysian research teams, a practical first investment is a bilingual evaluation set covering Malay and English technical records. Include local abbreviations, switching between languages and scans of varying quality. Measure disagreement between reviewers before comparing models.
+#Limitations, risks and governance
+>Where fluent answers become risky
+A hallucination can be a fabricated standard, a real clause attached to the wrong revision or a plausible result with an incorrect unit. The first is easy to flag with a catalogue search. The other two require checking the relationship between the source and the decision.
+@risks
+:Designing for review
+Use the voluntary risk-management approach described by NIST as a starting point [51]. Name the owner of each decision and define who can stop a deployment. A reviewer needs the original source, enough time to check it and authority to reject the proposed action.
+A privacy review should trace prompts, retrieval logs, backups and third-party tools. Minimise the records shared, separate tenant permissions and test deletion. For intellectual property, distinguish permission to run model weights from permission to reuse documents, training examples or generated code.
+A useful failure report identifies the model, prompt template, retrieved revision, tool response and resulting action. Retain only the minimum sensitive content needed to reconstruct the incident under the organisation’s retention policy.
+>Controlling changes after release
+A model update can change the format of an answer while leaving its general meaning intact. A downstream parser may still fail. Treat the model, prompt, retrieval index, tool schema and acceptance rules as a versioned system.
+@gates
+:Defensive controls
+Treat retrieved text as untrusted input. Keep credentials outside prompts and let a separate service enforce permissions. Validate tool arguments against a narrow schema. Require approval for changes to external records, even when a model claims that a document grants permission.
+Monitor refusals, unsupported claims and corrected decisions by language and task type. A single aggregate can conceal uneven service. Investigate sparse subgroups qualitatively before interpreting unstable rates as evidence of fairness.
+Set a resource budget too. Track energy per accepted job where metering permits and publish the boundary of the estimate. When the provider withholds operational detail, state the uncertainty. A model card cannot substitute for a facility meter.
+#Future outlook
+>Three paths from 2027 to 2030
+The scenarios vary two constraints. One is the reliability of verification over long tasks. The other is the availability of power, memory and integration capacity. They are conditional accounts of what could happen, with no assigned probabilities.
+@future
+:What would distinguish the paths?
+In the conservative case, review time remains high. Software agents prepare bounded patches and personal assistants retrieve documents with explicit consent. Smaller on-device models become attractive where data movement is difficult.
+In the moderate case, better tests and clear permissions let agents complete routine changes while escalating ambiguous ones. Firms invest in internal evaluation and tool integration. Robotics progresses first in settings with predictable objects and controlled access.
+In the accelerated case, reliable verification allows several tasks to run concurrently. The limiting resource may shift to grid connections, cooling and supervision. Evidence for this path would include fewer interventions on unseen tasks alongside stable defect rates. A higher score alone would be insufficient.
+>How to update the outlook
+The IEA’s Base Case implies an increase of roughly 128% between the 2024 estimate and the 2030 projection, equivalent to about 14.7% compound growth per year [44]. The rate summarises two rounded endpoints. It does not describe an observed annual series.
+@global
+:Indicators worth revisiting
+For software agents, monitor the fraction of accepted patches still in use after review. For personal assistants, count permission errors and successful withdrawals of consent. For robotics, track interventions per operating hour under changed lighting and unfamiliar objects. For local inference, measure energy per completed request within a fixed latency ceiling.
+A forecast about artificial general intelligence requires an operational definition of breadth, transfer, independence and reliability. Narrow tests and demonstrations offer no defensible date for crossing such a boundary. A system can succeed on expert questions while failing to recognise a missing premise.
+Revise the scenarios when independent replications, sustained deployment data or electricity constraints change. Keep earlier vintages so that a reader can identify which assumptions failed.
+#Conclusions and recommendations
+>Choose the task before the model
+The most defensible selections are narrow. They apply to recorded protocols and should be treated as candidates for a trial. A model outside these panels may be a better fit. The Aider records favour high effort for GPT-5 when accepted exercise count dominates. Medium effort cuts time substantially with a small loss in accepted cases [74].
+@recommend
+:How to spend the next evaluation budget
+For engineering students, compare a low-cost hosted option with a local model on the same worked problems. Require units, assumptions and an independently calculated answer. A cheaper response is of little value if it leaves a misconception undiscovered.
+For professional research, start with evidence retrieval and claim verification. Test the system on papers that disagree, check each quotation and ask what evidence would reverse the conclusion. The factuality results provide no basis for delegating final responsibility to a single model.
+For software teams, use a fixed repository snapshot and a common tool allowance. For local deployment, check the licence, memory headroom and support arrangements before committing to a checkpoint. The final choice depends on the acceptance rate under those constraints.
+>A decision that can be revisited
+An organisation can begin with one recurring task whose outcome is observable. Choose a baseline that staff already use, agree an acceptable error rate and record the time that qualified reviewers spend. Include difficult, incomplete and obsolete inputs in the evaluation set.
+@decision
+:When to stop
+A pilot should stop if the system cannot respect permissions, if material errors evade review or if the cost of rectification outweighs the benefit. Preserve rejected cases for the next evaluation. Declining to automate a particular decision can be a successful outcome of the trial.
+The history from attention to tool use shows why the unit of evaluation keeps changing. A model that once returned a string can now participate in a sequence of consequential operations. A deployment test must follow that sequence to its end.
+The strongest evidence of progress is a verified improvement in the work that matters to the user, measured under conditions another team can reconstruct. That standard can survive changes in product names, model scale and prevailing prices.

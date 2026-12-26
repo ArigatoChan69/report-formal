@@ -1,0 +1,12 @@
+Model / tier,Input USD/M,Output USD/M,Hit USD/M,Evidence,Source
+gpt-6.3-astra short,8,40,0.4,2026-12-26,[54]
+gpt-6.2-sol short,2,10,0.1,2026-12-26,[54]
+gpt-6.1-terra short,1,5,0.05,2026-12-26,[54]
+gpt-6-luna short,0.1,0.5,0.01,2026-12-26,[54]
+gpt-6.3-astra long,16,60,0.8,2026-12-26,[54]
+gpt-6.2-sol long,4,15,0.2,2026-12-26,[54]
+gpt-6.1-terra long,2,7.5,0.1,2026-12-26,[54]
+gpt-6-luna long,0.2,0.75,0.02,2026-12-26,[54]
+gpt-4.1 launch,2,8,0.5,2025-04-14,[52]
+gpt-4.1-mini launch,0.4,1.6,0.1,2025-04-14,[52]
+gpt-4.1-nano launch,0.1,0.4,0.025,2025-04-14,[52]
