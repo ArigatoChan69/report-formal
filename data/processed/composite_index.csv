@@ -1,0 +1,13 @@
+rank_base,model_name,categories_covered,weight_coverage_pct,composite_base_score,composite_equal_weights,composite_coding_heavy,aa_intelligence_index,lmarena_elo,general_reasoning,software_engineering,mathematics,scientific_reasoning,multimodal_understanding,agentic_capabilities,long_context,factual_reliability,rank_equal_weights,rank_coding_heavy
+1,Grok 4.6,2,35.0,97.5,97.8,96.9,55.8,1448.0,N/V,95.6,100.0,N/V,N/V,N/V,N/V,N/V,1,1
+2,GPT-5.6 Sol,4,50.0,95.0,94.0,96.1,N/V,N/V,N/V,96.2,100.0,N/V,85.8,N/V,93.8,N/V,2,2
+3,GPT-6.3 Astra,3,40.0,94.1,90.6,93.4,61.8,1528.0,95.8,N/V,N/V,97.0,N/V,N/V,N/V,78.9,3,3
+4,Claude Opus 5.6,4,40.0,91.8,90.5,93.3,65.0,1535.0,N/V,97.0,N/V,N/V,N/V,81.8,94.1,89.1,4,4
+5,DeepSeek-R1,2,30.0,84.4,84.4,87.0,N/V,1398.0,N/V,N/V,97.3,71.5,N/V,N/V,N/V,N/V,5,5
+6,Gemini 3 Flash,2,35.0,83.3,84.2,80.8,52.5,N/V,N/V,78.0,N/V,90.4,N/V,N/V,N/V,N/V,6,6
+7,Gemini 3.1 Pro,4,50.0,73.5,80.2,72.8,59.4,1512.0,46.5,N/V,N/V,95.4,83.9,N/V,95.2,N/V,7,7
+8,Claude 3.7 Sonnet,2,35.0,68.5,70.5,62.6,N/V,N/V,N/V,56.2,N/V,84.8,N/V,N/V,N/V,N/V,9,10
+9,Claude Fable 5.2,3,35.0,67.8,76.9,70.2,63.5,N/V,53.8,N/V,N/V,N/V,N/V,82.8,N/V,94.0,8,8
+10,GPT-4.1,2,30.0,60.4,63.3,56.8,N/V,N/V,N/V,54.6,N/V,N/V,72.0,N/V,N/V,N/V,10,11
+11,Gemini 3 Pro,2,40.0,53.6,53.6,62.7,N/V,N/V,31.1,76.2,N/V,N/V,N/V,N/V,N/V,N/V,11,9
+12,Gemini 2.5 Pro,2,40.0,32.2,32.2,43.2,N/V,1458.0,4.9,59.6,N/V,N/V,N/V,N/V,N/V,N/V,12,12

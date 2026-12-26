@@ -1,0 +1,12 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ephemeral LibreOffice profiles, temp exports & rendered preview PNGs
+logs/lo_profile/
+logs/verify_exports/
+previews/
+*.log
+.DS_Store

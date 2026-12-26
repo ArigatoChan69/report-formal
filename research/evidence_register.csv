@@ -1,0 +1,16 @@
+evidence_id,claim,evidence_classification,source_id,report_sections
+E01,Inference cost for GPT-3.5-equivalent performance fell >280-fold,Independently measured,S28,"Ch. 1, Ch. 7"
+E02,Frontier training compute grows ~5x/year (5.2-month doubling),Independently measured,S30,"Ch. 2, Ch. 8"
+E03,Global data centre electricity: 415 TWh (2024) to 945 TWh (2030 base case),Third-party estimate / Forecast,S40,"Ch. 8, Ch. 11"
+E04,USD/MYR official reference rate = 4.1515 MYR per 1 USD (24 Dec 2026),Official central bank data,S43,"Ch. 7, Ch. 9"
+E05,SWE-bench Verified top scores rose from 49% (Oct 2024) to 95-97% (late 2026 Mini-SWE-agent),Independently measured,S33,Ch. 6
+E06,GPQA Diamond reached 95.4%-97.0% in 2026 frontier models,Independently measured,S12,Ch. 6
+E07,Humanity's Last Exam remains unsaturated at 46.5%-54.8% (full multimodal),Independently measured,S35,"Ch. 6, Ch. 10"
+E08,ARC-AGI-2 rose from 4.9% (Gemini 2.5 Pro) to 31.1% (Gemini 3 Pro) and 95.8% (GPT-6.3 Astra),Independently measured,S34,Ch. 6
+E09,"88% global organisational AI use, 44% multi-unit scaling, 6% high EBIT impact",Industry survey,S41,Ch. 9
+E10,Malaysian corporate AI adoption ~38% (mid-2026); Johor ~80% DC capacity; 30% RE mandate,Government / Industry report,S44,Ch. 9
+E11,EU AI Act general enforcement active 2 Aug 2026; watermarking deadline 2 Dec 2026,Regulatory text,S45,Ch. 10
+E12,"NVIDIA B200: 4,500 FP8 TFLOPS, 192 GB HBM3e, 8.0 TB/s, 1,000W TDP",Official hardware spec,S37,Ch. 8
+E13,"AMD MI355X: 5,033 FP8 TFLOPS, 288 GB HBM3e, 8.0 TB/s, 1,400W TBP",Official hardware spec,S38,Ch. 8
+E14,DeepSeek-R1 open-weight MIT model achieved 79.8% AIME 2024 & 97.3% MATH-500 at $0.55/$2.19,Developer-reported / Verified,S18,"Ch. 4, Ch. 6, Ch. 7"
+E15,OECD estimates 0.2-0.6 percentage points annual multifactor productivity growth potential,Intergovernmental estimate,S42,Ch. 9

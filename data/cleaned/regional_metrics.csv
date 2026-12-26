@@ -1,0 +1,7 @@
+region,frontier_model_share_pct,corporate_adoption_pct,imf_readiness,key_driver,source_id
+United States,62,78,High (0.77),"Frontier labs, hyperscale compute & venture capital",S28
+China,22,65,Upper-Mid (0.64),"Open-weight MoE innovation (DeepSeek, Qwen, Moonshot)",S28
+European Union,8,54,High (0.72),"Mistral AI, industrial robotics & EU AI Act governance",S45
+Singapore,2,74,Very High (0.80),"Regional AI hub, talent density & JS-SEZ spillover",S42
+Malaysia,1,38,Upper-Mid (0.63),"Johor DC hub (~80% national capacity), NAIO & E&E exports",S44
+Rest of World,5,31,Mixed (0.45),"Cloud API access, emerging sovereign AI initiatives",S42

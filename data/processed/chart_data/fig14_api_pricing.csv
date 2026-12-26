@@ -1,0 +1,17 @@
+model_name,input_usd_1m,output_usd_1m,blended_usd_1m
+Mistral Large 3,0.5,1.5,0.75
+Gemini 3 Flash,0.35,2.5,0.8875
+DeepSeek-R1,0.55,2.19,0.96
+Amazon Nova Pro,0.8,3.2,1.4
+OpenAI o4-mini,1.1,4.4,1.925
+DeepSeek-V4 Pro,1.5,3.6,2.025
+Grok 4.6,1.75,5.0,2.5625
+Qwen3.8-Max,2.0,6.0,3.0
+GPT-5,1.25,10.0,3.4375
+GPT-4.1,2.0,8.0,3.5
+Claude Sonnet 5.6,2.0,10.0,4.0
+Cohere Command A,2.5,10.0,4.375
+GPT-4o (Oct 2024),2.5,10.0,4.375
+Gemini 3 Pro,2.0,12.0,4.5
+GPT-6.3 Astra,2.5,12.0,4.875
+Claude Opus 5.6,4.0,20.0,8.0

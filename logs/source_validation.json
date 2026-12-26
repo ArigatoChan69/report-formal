@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "cutoff_date": "2026-12-26",
+  "stats": {
+    "sources_count": 45,
+    "models_raw.csv": 42,
+    "benchmarks_raw.csv": 66,
+    "pricing_raw.csv": 30,
+    "hardware_raw.csv": 10,
+    "historical_progress_raw.csv": 10
+  },
+  "issues_count": 0,
+  "issues": []
+}

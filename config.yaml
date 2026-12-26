@@ -1,0 +1,92 @@
+project:
+  name: "PROJECT ATLAS"
+  title: "THE EVOLUTION OF ARTIFICIAL INTELLIGENCE"
+  subtitle: "A Global Comparative Study of Frontier AI Models, Computational Performance, Economic Impact and Technological Progress"
+  research_period: "2017–2026"
+  author: "Muhamad Marzuki"
+  publication_type: "Independent Technical Research Report"
+  edition: "First Edition"
+  language: "en-GB"
+  cutoff_date: "2026-12-26"
+  publication_month: "December 2026"
+
+currency:
+  base: "USD"
+  secondary: "MYR"
+  usd_to_myr: 4.1515
+  exchange_rate_date: "2026-12-24"
+  exchange_rate_source: "Bank Negara Malaysia (BNM) Official Reference Rate"
+  exchange_rate_url: "https://www.bnm.gov.my/exchange-rates"
+
+design:
+  page_size: "A4"
+  margins_mm:
+    top: 22
+    bottom: 22
+    left: 24
+    right: 20
+  colours:
+    primary_navy: "#10243E"
+    secondary_blue: "#2457A6"
+    technical_teal: "#087F83"
+    accent_gold: "#B88934"
+    main_text: "#202B38"
+    secondary_text: "#526071"
+    light_bg: "#F2F5F8"
+    divider: "#D6DFE8"
+    white: "#FFFFFF"
+  fonts:
+    heading: "Inter"
+    body: "DejaVu Serif"
+    mono: "DejaVu Sans Mono"
+    fallback_sans: "DejaVu Sans"
+
+workloads:
+  student:
+    label: "Scenario A — University Student"
+    monthly_input_tokens: 1000000
+    monthly_output_tokens: 200000
+    cache_hit_ratio: 0.20
+  developer:
+    label: "Scenario B — Software Developer"
+    monthly_input_tokens: 10000000
+    monthly_output_tokens: 2000000
+    cache_hit_ratio: 0.40
+  coding_agent:
+    label: "Scenario C — Autonomous Coding Agent"
+    monthly_input_tokens: 50000000
+    monthly_output_tokens: 10000000
+    cache_hit_ratio: 0.60
+  small_enterprise:
+    label: "Scenario D — Small Enterprise"
+    monthly_input_tokens: 100000000
+    monthly_output_tokens: 20000000
+    cache_hit_ratio: 0.35
+
+energy_model:
+  hypothetical_it_power_mw: 50.0
+  baseline_pue: 1.25
+  baseline_utilisation: 0.75
+  annual_hours: 8760
+  pue_sensitivity: [1.10, 1.25, 1.40, 1.55]
+  utilisation_sensitivity: [0.50, 0.65, 0.75, 0.85, 0.95]
+  grid_carbon_intensity_kg_per_mwh: 380.0
+
+composite_index_weights:
+  general_reasoning: 0.20
+  software_engineering: 0.20
+  mathematics: 0.15
+  scientific_reasoning: 0.15
+  multimodal_understanding: 0.10
+  agentic_capabilities: 0.10
+  long_context: 0.05
+  factual_reliability: 0.05
+
+paths:
+  research_dir: "research"
+  data_dir: "data"
+  assets_dir: "assets"
+  content_dir: "content"
+  output_dir: "output"
+  previews_dir: "previews"
+  logs_dir: "logs"

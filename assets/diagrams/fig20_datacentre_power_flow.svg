@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350">
+    <rect width="920" height="350" fill="#FFFFFF"/>
+    <text x="460" y="28" font-family="Inter, DejaVu Sans" font-size="16" font-weight="bold" fill="#10243E" text-anchor="middle">Figure 20: AI Data Centre Electrical Power Flow &amp; PUE Accounting (Hypothetical 50 MW IT Facility)</text>
+    <defs>
+      <marker id="arr20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#10243E"/>
+      </marker>
+    </defs>
+
+    <!-- Grid Supply -->
+    <rect x="25" y="110" width="150" height="90" rx="6" fill="#10243E"/>
+    <text x="100" y="138" font-family="Inter, DejaVu Sans" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Utility Grid / PPA</text>
+    <text x="100" y="158" font-family="Inter, DejaVu Sans" font-size="10" fill="#DCE8F8" text-anchor="middle">132 kV / 275 kV Intake</text>
+    <text x="100" y="178" font-family="Inter, DejaVu Sans" font-size="10.5" font-weight="bold" fill="#B88934" text-anchor="middle">46.88 MW Avg</text>
+    <text x="100" y="192" font-family="Inter, DejaVu Sans" font-size="8.5" fill="#B6C6D8" text-anchor="middle">(at 75% util, PUE 1.25)</text>
+
+    <!-- Substation / UPS -->
+    <rect x="215" y="110" width="165" height="90" rx="6" fill="#2457A6"/>
+    <text x="297" y="138" font-family="Inter, DejaVu Sans" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Transformers &amp; UPS</text>
+    <text x="297" y="158" font-family="Inter, DejaVu Sans" font-size="10" fill="#DCE8F8" text-anchor="middle">Switchgear &amp; PDU</text>
+    <text x="297" y="178" font-family="Inter, DejaVu Sans" font-size="9.5" fill="#FFDFA8" text-anchor="middle">Distribution Loss ~5–7%</text>
+
+    <!-- IT Compute Hall -->
+    <rect x="435" y="65" width="215" height="95" rx="6" fill="#087F83"/>
+    <text x="542" y="93" font-family="Inter, DejaVu Sans" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">IT Equipment Load (Compute)</text>
+    <text x="542" y="113" font-family="Inter, DejaVu Sans" font-size="10" fill="#D4F0F1" text-anchor="middle">GPU/TPU Racks, Networking, Storage</text>
+    <text x="542" y="134" font-family="Inter, DejaVu Sans" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">37.50 MW Avg IT Load</text>
+    <text x="542" y="150" font-family="Inter, DejaVu Sans" font-size="9" fill="#D4F0F1" text-anchor="middle">(50 MW Rated × 75% Utilisation)</text>
+
+    <!-- Cooling & Facility Overhead -->
+    <rect x="435" y="185" width="215" height="80" rx="6" fill="#F2F5F8" stroke="#B88934" stroke-width="1.5"/>
+    <text x="542" y="210" font-family="Inter, DejaVu Sans" font-size="11" font-weight="bold" fill="#10243E" text-anchor="middle">Cooling &amp; Facility Overhead</text>
+    <text x="542" y="228" font-family="Inter, DejaVu Sans" font-size="9.5" fill="#202B38" text-anchor="middle">Direct-to-Chip Liquid / Chillers / Pumps</text>
+    <text x="542" y="248" font-family="Inter, DejaVu Sans" font-size="10.5" font-weight="bold" fill="#B88934" text-anchor="middle">9.38 MW Overhead (20% of Total)</text>
+
+    <!-- Equations Box -->
+    <rect x="685" y="65" width="210" height="200" rx="6" fill="#F2F5F8" stroke="#10243E" stroke-width="1.3"/>
+    <text x="790" y="90" font-family="Inter, DejaVu Sans" font-size="11.5" font-weight="bold" fill="#10243E" text-anchor="middle">Engineering Equations</text>
+    <line x1="702" y1="100" x2="878" y2="100" stroke="#D6DFE8"/>
+    <text x="790" y="122" font-family="DejaVu Sans Mono, monospace" font-size="9.5" fill="#202B38" text-anchor="middle">PUE = Total / IT Energy</text>
+    <text x="790" y="140" font-family="DejaVu Sans Mono, monospace" font-size="9.5" fill="#2457A6" text-anchor="middle">= 46.88 / 37.50 = 1.25</text>
+    <line x1="702" y1="156" x2="878" y2="156" stroke="#D6DFE8"/>
+    <text x="790" y="178" font-family="DejaVu Sans Mono, monospace" font-size="9" fill="#202B38" text-anchor="middle">Annual Energy (MWh)</text>
+    <text x="790" y="196" font-family="DejaVu Sans Mono, monospace" font-size="9" fill="#202B38" text-anchor="middle">= 46.88 MW × 8,760 h</text>
+    <text x="790" y="218" font-family="DejaVu Sans Mono, monospace" font-size="10.5" font-weight="bold" fill="#087F83" text-anchor="middle">= 410,625 MWh/yr</text>
+    <text x="790" y="238" font-family="Inter, DejaVu Sans" font-size="9" fill="#526071" text-anchor="middle">(410.6 GWh ≈ 0.41 TWh/yr)</text>
+
+    <line x1="175" y1="155" x2="211" y2="155" stroke="#10243E" stroke-width="2" marker-end="url(#arr20)"/>
+    <line x1="380" y1="140" x2="431" y2="115" stroke="#10243E" stroke-width="2" marker-end="url(#arr20)"/>
+    <line x1="380" y1="175" x2="431" y2="220" stroke="#B88934" stroke-width="2" marker-end="url(#arr20)"/>
+
+    <text x="25" y="330" font-family="Inter, DejaVu Sans" font-size="9" font-style="italic" fill="#526071">Note: Illustrative hypothetical engineering model (50 MW IT capacity, 75% utilisation, PUE 1.25). Grid benchmarks per IEA Energy and AI [S40].</text>
+    </svg>

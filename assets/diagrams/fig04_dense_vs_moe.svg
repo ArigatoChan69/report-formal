@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360">
+    <rect width="920" height="360" fill="#FFFFFF"/>
+    <text x="460" y="28" font-family="Inter, DejaVu Sans" font-size="16" font-weight="bold" fill="#10243E" text-anchor="middle">Figure 4: Dense Transformer vs. Sparse Mixture-of-Experts (MoE) Parameter Activation</text>
+    <defs>
+      <marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#10243E"/>
+      </marker>
+    </defs>
+    <!-- Dense Panel -->
+    <rect x="30" y="55" width="405" height="260" rx="8" fill="#F2F5F8" stroke="#D6DFE8" stroke-width="1.2"/>
+    <text x="232" y="80" font-family="Inter, DejaVu Sans" font-size="12.5" font-weight="bold" fill="#10243E" text-anchor="middle">Dense Architecture (e.g., Phi-4 14.7B, Command A 111B)</text>
+    <rect x="145" y="255" width="175" height="34" rx="5" fill="#10243E"/>
+    <text x="232" y="276" font-family="Inter, DejaVu Sans" font-size="10.5" fill="#FFFFFF" text-anchor="middle">Input Token Representation</text>
+    <rect x="75" y="140" width="315" height="82" rx="6" fill="#2457A6"/>
+    <text x="232" y="174" font-family="Inter, DejaVu Sans" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Single Monolithic FFN Matrix</text>
+    <text x="232" y="195" font-family="Inter, DejaVu Sans" font-size="10" fill="#DCE8F8" text-anchor="middle">100% of Parameters Active for Every Token</text>
+    <rect x="145" y="95" width="175" height="28" rx="5" fill="#FFFFFF" stroke="#10243E" stroke-width="1.2"/>
+    <text x="232" y="113" font-family="Inter, DejaVu Sans" font-size="10" fill="#10243E" text-anchor="middle">Higher FLOPs per Token</text>
+    <line x1="232" y1="255" x2="232" y2="226" stroke="#10243E" stroke-width="1.8" marker-end="url(#arr4)"/>
+    <line x1="232" y1="140" x2="232" y2="127" stroke="#10243E" stroke-width="1.8" marker-end="url(#arr4)"/>
+
+    <!-- MoE Panel -->
+    <rect x="465" y="55" width="425" height="260" rx="8" fill="#F2F5F8" stroke="#D6DFE8" stroke-width="1.2"/>
+    <text x="677" y="80" font-family="Inter, DejaVu Sans" font-size="12.5" font-weight="bold" fill="#10243E" text-anchor="middle">Sparse MoE (e.g., DeepSeek-V3 671B / 37B Active)</text>
+    <rect x="590" y="268" width="175" height="30" rx="5" fill="#10243E"/>
+    <text x="677" y="287" font-family="Inter, DejaVu Sans" font-size="10.5" fill="#FFFFFF" text-anchor="middle">Input Token Representation</text>
+
+    <rect x="585" y="218" width="185" height="30" rx="5" fill="#B88934"/>
+    <text x="677" y="237" font-family="Inter, DejaVu Sans" font-size="10.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Gating Router (Top-k Selection)</text>
+    <line x1="677" y1="268" x2="677" y2="252" stroke="#10243E" stroke-width="1.6" marker-end="url(#arr4)"/>
+
+    <!-- 6 Expert boxes, 2 active -->
+    <rect x="485" y="138" width="56" height="52" rx="4" fill="#FFFFFF" stroke="#D6DFE8" stroke-width="1.2"/>
+    <text x="513" y="168" font-family="Inter, DejaVu Sans" font-size="9.5" fill="#526071" text-anchor="middle">Exp 1</text>
+
+    <rect x="550" y="138" width="56" height="52" rx="4" fill="#087F83"/>
+    <text x="578" y="162" font-family="Inter, DejaVu Sans" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Exp 2</text>
+    <text x="578" y="177" font-family="Inter, DejaVu Sans" font-size="8" fill="#D4F0F1" text-anchor="middle">ACTIVE</text>
+
+    <rect x="615" y="138" width="56" height="52" rx="4" fill="#FFFFFF" stroke="#D6DFE8" stroke-width="1.2"/>
+    <text x="643" y="168" font-family="Inter, DejaVu Sans" font-size="9.5" fill="#526071" text-anchor="middle">Exp 3</text>
+
+    <rect x="680" y="138" width="56" height="52" rx="4" fill="#FFFFFF" stroke="#D6DFE8" stroke-width="1.2"/>
+    <text x="708" y="168" font-family="Inter, DejaVu Sans" font-size="9.5" fill="#526071" text-anchor="middle">Exp 4</text>
+
+    <rect x="745" y="138" width="56" height="52" rx="4" fill="#087F83"/>
+    <text x="773" y="162" font-family="Inter, DejaVu Sans" font-size="9.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Exp 5</text>
+    <text x="773" y="177" font-family="Inter, DejaVu Sans" font-size="8" fill="#D4F0F1" text-anchor="middle">ACTIVE</text>
+
+    <rect x="810" y="138" width="60" height="52" rx="4" fill="#FFFFFF" stroke="#D6DFE8" stroke-width="1.2"/>
+    <text x="840" y="168" font-family="Inter, DejaVu Sans" font-size="9.5" fill="#526071" text-anchor="middle">Exp N</text>
+
+    <line x1="640" y1="218" x2="578" y2="194" stroke="#087F83" stroke-width="1.8" marker-end="url(#arr4)"/>
+    <line x1="715" y1="218" x2="773" y2="194" stroke="#087F83" stroke-width="1.8" marker-end="url(#arr4)"/>
+
+    <rect x="550" y="95" width="255" height="28" rx="5" fill="#FFFFFF" stroke="#087F83" stroke-width="1.3"/>
+    <text x="677" y="113" font-family="Inter, DejaVu Sans" font-size="10" fill="#10243E" text-anchor="middle">Weighted Sum (5–15% Active Params / Token)</text>
+    <line x1="578" y1="138" x2="640" y2="126" stroke="#087F83" stroke-width="1.5"/>
+    <line x1="773" y1="138" x2="715" y2="126" stroke="#087F83" stroke-width="1.5"/>
+
+    <text x="30" y="342" font-family="Inter, DejaVu Sans" font-size="9" font-style="italic" fill="#526071">Source: Original schematic referencing DeepSeek-V3 (671B/37B) [S17], Llama 4 Maverick (400B/17B) [S20] and Qwen3-235B-A22B [S21].</text>
+    </svg>

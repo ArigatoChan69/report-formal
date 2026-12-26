@@ -1,0 +1,1117 @@
+{
+  "T01_frontier_specs": {
+    "caption": "Table 1: Selected Frontier and Open-Weight AI Model Specifications (2024\u20132026)",
+    "headers": [
+      "Model",
+      "Developer",
+      "Release",
+      "Arch.",
+      "Total (B)",
+      "Active (B)",
+      "Context",
+      "Open-Wt",
+      "Licence"
+    ],
+    "rows": [
+      [
+        "Phi-4 (14.7B)",
+        "Microsoft",
+        "2024-12-12",
+        "Dense",
+        "14.7",
+        "14.7",
+        "16K",
+        "Yes",
+        "MIT"
+      ],
+      [
+        "DeepSeek-R1",
+        "DeepSeek",
+        "2025-01-20",
+        "MoE (RL)",
+        "671",
+        "37",
+        "128K",
+        "Yes",
+        "MIT"
+      ],
+      [
+        "Llama 4 Maverick",
+        "Meta",
+        "2025-04-05",
+        "MoE",
+        "400",
+        "17",
+        "1,000K",
+        "Yes",
+        "Llama 4 Community"
+      ],
+      [
+        "Qwen3-235B-A22B",
+        "Alibaba Qwen",
+        "2025-04-29",
+        "MoE",
+        "235",
+        "22",
+        "128K",
+        "Yes",
+        "Apache 2.0"
+      ],
+      [
+        "GPT-5",
+        "OpenAI",
+        "2025-08-07",
+        "Unified Reasoning",
+        "N/D",
+        "N/D",
+        "400K",
+        "No",
+        "Proprietary"
+      ],
+      [
+        "Kimi K2 Thinking",
+        "Moonshot AI",
+        "2025-11-06",
+        "MoE",
+        "1000",
+        "32",
+        "262K",
+        "Yes",
+        "Modified MIT"
+      ],
+      [
+        "Gemini 3 Flash",
+        "Google DeepMind",
+        "2025-12-12",
+        "MoE",
+        "N/D",
+        "N/D",
+        "1,049K",
+        "No",
+        "Proprietary"
+      ],
+      [
+        "Gemini 3.1 Pro",
+        "Google DeepMind",
+        "2026-03-10",
+        "MoE",
+        "N/D",
+        "N/D",
+        "2,000K",
+        "No",
+        "Proprietary"
+      ],
+      [
+        "Mistral Large 3",
+        "Mistral AI",
+        "2026-03-15",
+        "Dense/MoE",
+        "N/D",
+        "N/D",
+        "262K",
+        "Yes",
+        "Mistral Research/Comm"
+      ],
+      [
+        "Grok 4.6",
+        "xAI",
+        "2026-07-22",
+        "Unified Reasoning",
+        "N/D",
+        "N/D",
+        "256K",
+        "No",
+        "Proprietary"
+      ],
+      [
+        "DeepSeek-V4 Pro",
+        "DeepSeek",
+        "2026-08-13",
+        "MoE",
+        "N/D",
+        "N/D",
+        "256K",
+        "Yes",
+        "Open-Weight"
+      ],
+      [
+        "Qwen3.8-Max",
+        "Alibaba Qwen",
+        "2026-08-18",
+        "MoE",
+        "2400",
+        "N/D",
+        "256K",
+        "Yes",
+        "Open-Weight"
+      ],
+      [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "2026-11-12",
+        "Unified Reasoning",
+        "N/D",
+        "N/D",
+        "1,000K",
+        "No",
+        "Proprietary"
+      ],
+      [
+        "Claude Opus 5.6",
+        "Anthropic",
+        "2026-12-21",
+        "Hybrid Reasoning",
+        "N/D",
+        "N/D",
+        "1,000K",
+        "No",
+        "Proprietary"
+      ],
+      [
+        "Claude Sonnet 5.6",
+        "Anthropic",
+        "2026-12-21",
+        "Hybrid Reasoning",
+        "N/D",
+        "N/D",
+        "1,000K",
+        "No",
+        "Proprietary"
+      ]
+    ],
+    "source": "Sources: Official model cards and technical reports [S12\u2013S27]. N/D = Not disclosed."
+  },
+  "T02_benchmark_suites": {
+    "caption": "Table 2: Evaluated Benchmark Suites, Protocols and Saturation Status (December 2026)",
+    "headers": [
+      "Benchmark",
+      "Version",
+      "Domain",
+      "Metric",
+      "Protocol",
+      "Status (Peak)",
+      "Ref."
+    ],
+    "rows": [
+      [
+        "GPQA Diamond",
+        "v1.0",
+        "PhD Science",
+        "Accuracy (%)",
+        "Pass@1, tool-free",
+        "Near-saturated (97.0%)",
+        "[S12, S16]"
+      ],
+      [
+        "Humanity's Last Exam",
+        "Full Multimodal",
+        "General Reasoning",
+        "Accuracy (%)",
+        "2,500+ expert Qs",
+        "Active frontier (54.8%)",
+        "[S35]"
+      ],
+      [
+        "ARC-AGI-2",
+        "v2 Public Eval",
+        "Fluid Abstraction",
+        "Accuracy (%)",
+        "Few-shot grid logic",
+        "Rapidly scaling (95.8%)",
+        "[S34]"
+      ],
+      [
+        "AIME 2025",
+        "2025",
+        "Mathematics",
+        "Accuracy (%)",
+        "30 competition items",
+        "Saturated (100%)",
+        "[S11, S27]"
+      ],
+      [
+        "SWE-bench Verified",
+        "v1.0 / Mini-SWE",
+        "Software Eng.",
+        "Resolved (%)",
+        "500 GitHub issues",
+        "Nearing ceiling (97.0%)",
+        "[S33]"
+      ],
+      [
+        "MMMU-Pro",
+        "10-Option",
+        "Multimodal",
+        "Accuracy (%)",
+        "Vision-heavy college",
+        "Active frontier (85.8%)",
+        "[S12, S16]"
+      ],
+      [
+        "OSWorld-Verified",
+        "v2 Verified",
+        "Computer Use",
+        "Success (%)",
+        "Live OS GUI + Bash",
+        "Above human (82.8%)",
+        "[S36]"
+      ],
+      [
+        "SimpleQA Verified",
+        "Epoch Verified",
+        "Factuality",
+        "Accuracy (%)",
+        "Strict short-form",
+        "Active frontier (94.0%)",
+        "[S30]"
+      ],
+      [
+        "RULER",
+        "128K Context",
+        "Long-Context",
+        "Accuracy (%)",
+        "Multi-hop retrieval",
+        "High retention (95.2%)",
+        "[S16, S21]"
+      ],
+      [
+        "LMArena Elo",
+        "Overall Text",
+        "Human Preference",
+        "Bradley-Terry",
+        "Blind A/B voting",
+        "Continuous (1,535 Elo)",
+        "[S32]"
+      ]
+    ],
+    "source": "Sources: Independent benchmark consortia and Epoch AI [S28\u2013S36]."
+  },
+  "T03_category_leaders": {
+    "caption": "Table 3: Independently Verified Category Leaders by Compatible Evaluation Protocol (December 2026)",
+    "headers": [
+      "Domain",
+      "Benchmark & Protocol",
+      "Leading Model",
+      "Top Score",
+      "Runner-Up / Notable",
+      "Ref."
+    ],
+    "rows": [
+      [
+        "Scientific Reasoning",
+        "GPQA Diamond (Tool-Free)",
+        "GPT-6.3 Astra",
+        "97.0%",
+        "Gemini 3.1 Pro (95.4%)",
+        "[S12, S16]"
+      ],
+      [
+        "General Reasoning",
+        "Humanity's Last Exam (Full)",
+        "GPT-6.3 Astra",
+        "54.8%",
+        "Claude Fable 5.2 (53.8%)",
+        "[S35]"
+      ],
+      [
+        "Abstract Reasoning",
+        "ARC-AGI-2 (Public Eval)",
+        "GPT-6.3 Astra",
+        "95.8%",
+        "Gemini 3 Pro (31.1%)*",
+        "[S34]"
+      ],
+      [
+        "Software Engineering",
+        "SWE-bench Verified (Mini-SWE)",
+        "Claude Opus 5.6",
+        "97.0%",
+        "DeepSeek-V4 Pro (96.4%)",
+        "[S33]"
+      ],
+      [
+        "Mathematics",
+        "AIME 2025 (Tool-Free)",
+        "GPT-5.6 Sol / Grok 4.6",
+        "100.0%",
+        "Kimi K2 Thinking (100%\u2020)",
+        "[S12, S27]"
+      ],
+      [
+        "Multimodal",
+        "MMMU-Pro (10-Option)",
+        "GPT-5.6 Sol",
+        "85.8%",
+        "Kimi K3.1 Pro (84.1%)",
+        "[S12, S27]"
+      ],
+      [
+        "Computer Use",
+        "OSWorld-Verified (v2)",
+        "Claude Fable 5.2",
+        "82.8%",
+        "Claude Opus 5.6 (81.8%)",
+        "[S36]"
+      ],
+      [
+        "Factual Reliability",
+        "SimpleQA Verified (Epoch)",
+        "Claude Fable 5.2",
+        "94.0%",
+        "Claude Opus 5.6 (89.1%)",
+        "[S30]"
+      ],
+      [
+        "Human Preference",
+        "LMArena Chatbot Arena",
+        "Claude Opus 5.6",
+        "1,535 Elo",
+        "GPT-6.3 Astra (1,528 Elo)",
+        "[S32]"
+      ],
+      [
+        "Composite Independent",
+        "Artificial Analysis v5.1",
+        "Claude Opus 5.6",
+        "65.0",
+        "Claude Fable 5.2 (63.5)",
+        "[S31]"
+      ]
+    ],
+    "source": "Sources: [S12\u2013S36]. *2025 baseline shown where 2026 peers are N/V; \u2020Kimi K2 Thinking used Python tool."
+  },
+  "T04_composite_sensitivity": {
+    "caption": "Table 4: Transparent Composite Index with Weight-Sensitivity & Coverage Disclosure",
+    "headers": [
+      "Rank",
+      "Model",
+      "Coverage",
+      "Base Score",
+      "Equal-Wt (Rk)",
+      "Coding-Heavy (Rk)",
+      "AA v5.1",
+      "Elo"
+    ],
+    "rows": [
+      [
+        "1",
+        "Grok 4.6",
+        "35.0%",
+        "97.5",
+        "97.8 (#1)",
+        "96.9 (#1)",
+        "55.8",
+        "1448.0"
+      ],
+      [
+        "2",
+        "GPT-5.6 Sol",
+        "50.0%",
+        "95.0",
+        "94.0 (#2)",
+        "96.1 (#2)",
+        "N/V",
+        "N/V"
+      ],
+      [
+        "3",
+        "GPT-6.3 Astra",
+        "40.0%",
+        "94.1",
+        "90.6 (#3)",
+        "93.4 (#3)",
+        "61.8",
+        "1528.0"
+      ],
+      [
+        "4",
+        "Claude Opus 5.6",
+        "40.0%",
+        "91.8",
+        "90.5 (#4)",
+        "93.3 (#4)",
+        "65.0",
+        "1535.0"
+      ],
+      [
+        "5",
+        "DeepSeek-R1",
+        "30.0%",
+        "84.4",
+        "84.4 (#5)",
+        "87.0 (#5)",
+        "N/V",
+        "1398.0"
+      ],
+      [
+        "6",
+        "Gemini 3 Flash",
+        "35.0%",
+        "83.3",
+        "84.2 (#6)",
+        "80.8 (#6)",
+        "52.5",
+        "N/V"
+      ],
+      [
+        "7",
+        "Gemini 3.1 Pro",
+        "50.0%",
+        "73.5",
+        "80.2 (#7)",
+        "72.8 (#7)",
+        "59.4",
+        "1512.0"
+      ],
+      [
+        "8",
+        "Claude 3.7 Sonnet",
+        "35.0%",
+        "68.5",
+        "70.5 (#9)",
+        "62.6 (#10)",
+        "N/V",
+        "N/V"
+      ],
+      [
+        "9",
+        "Claude Fable 5.2",
+        "35.0%",
+        "67.8",
+        "76.9 (#8)",
+        "70.2 (#8)",
+        "63.5",
+        "N/V"
+      ],
+      [
+        "10",
+        "GPT-4.1",
+        "30.0%",
+        "60.4",
+        "63.3 (#10)",
+        "56.8 (#11)",
+        "N/V",
+        "N/V"
+      ],
+      [
+        "11",
+        "Gemini 3 Pro",
+        "40.0%",
+        "53.6",
+        "53.6 (#11)",
+        "62.7 (#9)",
+        "N/V",
+        "N/V"
+      ],
+      [
+        "12",
+        "Gemini 2.5 Pro",
+        "40.0%",
+        "32.2",
+        "32.2 (#12)",
+        "43.2 (#12)",
+        "N/V",
+        "1458.0"
+      ]
+    ],
+    "source": "Calculated programmatically from verified percentage benchmarks; missing scores excluded (never set to 0). Editorial weights."
+  },
+  "T05_api_pricing": {
+    "caption": "Table 5: Verified API Pricing (USD & MYR at BNM Rate 4.1515 on 24 Dec 2026) and Throughput",
+    "headers": [
+      "Model",
+      "Developer",
+      "In ($/1M)",
+      "Out ($/1M)",
+      "Blended (RM/1M)",
+      "Cache ($/1M)",
+      "Speed",
+      "Open-Wt"
+    ],
+    "rows": [
+      [
+        "Claude Opus 5.6",
+        "Anthropic",
+        "$4.00",
+        "$20.00",
+        "RM 33.21",
+        "0.4",
+        "68 t/s",
+        "No"
+      ],
+      [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "$2.50",
+        "$12.00",
+        "RM 20.24",
+        "0.25",
+        "92 t/s",
+        "No"
+      ],
+      [
+        "Gemini 3 Pro",
+        "Google DeepMind",
+        "$2.00",
+        "$12.00",
+        "RM 18.68",
+        "0.5",
+        "124 t/s",
+        "No"
+      ],
+      [
+        "Claude Sonnet 5.6",
+        "Anthropic",
+        "$2.00",
+        "$10.00",
+        "RM 16.61",
+        "0.2",
+        "96 t/s",
+        "No"
+      ],
+      [
+        "GPT-5",
+        "OpenAI",
+        "$1.25",
+        "$10.00",
+        "RM 14.27",
+        "0.125",
+        "105 t/s",
+        "No"
+      ],
+      [
+        "Qwen3.8-Max",
+        "Alibaba Qwen",
+        "$2.00",
+        "$6.00",
+        "RM 12.45",
+        "0.25",
+        "94 t/s",
+        "Yes"
+      ],
+      [
+        "Grok 4.6",
+        "xAI",
+        "$1.75",
+        "$5.00",
+        "RM 10.64",
+        "0.5",
+        "102 t/s",
+        "No"
+      ],
+      [
+        "DeepSeek-V4 Pro",
+        "DeepSeek",
+        "$1.50",
+        "$3.60",
+        "RM 8.41",
+        "0.15",
+        "86 t/s",
+        "Yes"
+      ],
+      [
+        "OpenAI o4-mini",
+        "OpenAI",
+        "$1.10",
+        "$4.40",
+        "RM 7.99",
+        "0.275",
+        "132 t/s",
+        "No"
+      ],
+      [
+        "Gemini 3 Flash",
+        "Google DeepMind",
+        "$0.35",
+        "$2.50",
+        "RM 3.68",
+        "0.0875",
+        "290 t/s",
+        "No"
+      ],
+      [
+        "Mistral Large 3",
+        "Mistral AI",
+        "$0.50",
+        "$1.50",
+        "RM 3.11",
+        "N/D",
+        "115 t/s",
+        "Yes"
+      ],
+      [
+        "DeepSeek-V4.1 Flash",
+        "DeepSeek",
+        "$0.20",
+        "$0.80",
+        "RM 1.45",
+        "0.02",
+        "225 t/s",
+        "Yes"
+      ],
+      [
+        "Claude Haiku 5.5",
+        "Anthropic",
+        "$0.10",
+        "$0.50",
+        "RM 0.83",
+        "0.01",
+        "210 t/s",
+        "No"
+      ],
+      [
+        "Phi-4 14.7B (Hosted)",
+        "Microsoft",
+        "$0.07",
+        "$0.14",
+        "RM 0.36",
+        "N/A",
+        "195 t/s",
+        "Yes"
+      ]
+    ],
+    "source": "Sources: Official provider API schedules [S11\u2013S24], Artificial Analysis [S31], BNM [S43]. Blended = 75% In / 25% Out."
+  },
+  "T06_workload_scenarios": {
+    "caption": "Table 6: Illustrative Monthly API Cost Scenarios (Standard Uncached, USD / MYR)",
+    "headers": [
+      "Model",
+      "A: Student\n(1M/0.2M)",
+      "B: Developer\n(10M/2M)",
+      "C: Coding Agent\n(50M/10M)",
+      "D: Enterprise\n(100M/20M)"
+    ],
+    "rows": [
+      [
+        "Claude Opus 5.6",
+        "$8.00 / RM 33",
+        "$80.00 / RM 332",
+        "$400.00 / RM 1,661",
+        "$800.00 / RM 3,321"
+      ],
+      [
+        "GPT-6.3 Astra",
+        "$4.90 / RM 20",
+        "$49.00 / RM 203",
+        "$245.00 / RM 1,017",
+        "$490.00 / RM 2,034"
+      ],
+      [
+        "Claude Sonnet 5.6",
+        "$4.00 / RM 17",
+        "$40.00 / RM 166",
+        "$200.00 / RM 830",
+        "$400.00 / RM 1,661"
+      ],
+      [
+        "DeepSeek-V4 Pro",
+        "$2.22 / RM 9",
+        "$22.20 / RM 92",
+        "$111.00 / RM 461",
+        "$222.00 / RM 922"
+      ],
+      [
+        "Gemini 3 Flash",
+        "$0.85 / RM 4",
+        "$8.50 / RM 35",
+        "$42.50 / RM 176",
+        "$85.00 / RM 353"
+      ],
+      [
+        "DeepSeek-V4.1 Flash",
+        "$0.36 / RM 1",
+        "$3.60 / RM 15",
+        "$18.00 / RM 75",
+        "$36.00 / RM 149"
+      ]
+    ],
+    "source": "Illustrative workloads calculated programmatically using verified Dec 2026 prices & BNM FX=4.1515 MYR/USD [S43]."
+  },
+  "T07_hardware_specs": {
+    "caption": "Table 7: Enterprise AI Accelerator Specifications (Dense Peak Values Without 2:4 Sparsity)",
+    "headers": [
+      "Accelerator",
+      "Vendor",
+      "Arch.",
+      "Year",
+      "FP8 TFLOPS",
+      "HBM (GB)",
+      "BW (TB/s)",
+      "TDP (W)",
+      "FP8/W"
+    ],
+    "rows": [
+      [
+        "NVIDIA H100 SXM",
+        "NVIDIA",
+        "Hopper",
+        "2022",
+        "1979",
+        "80",
+        "3.35",
+        "700",
+        "2.83"
+      ],
+      [
+        "NVIDIA H200 SXM",
+        "NVIDIA",
+        "Hopper",
+        "2024",
+        "1979",
+        "141",
+        "4.8",
+        "700",
+        "2.83"
+      ],
+      [
+        "NVIDIA B200 SXM",
+        "NVIDIA",
+        "Blackwell",
+        "2025",
+        "4500",
+        "192",
+        "8.0",
+        "1000",
+        "4.5"
+      ],
+      [
+        "NVIDIA GB200 (per GPU)",
+        "NVIDIA",
+        "Blackwell",
+        "2025",
+        "4500",
+        "192",
+        "8.0",
+        "1200",
+        "3.75"
+      ],
+      [
+        "AMD Instinct MI300X",
+        "AMD",
+        "CDNA 3",
+        "2023",
+        "2615",
+        "192",
+        "5.3",
+        "750",
+        "3.49"
+      ],
+      [
+        "AMD Instinct MI325X",
+        "AMD",
+        "CDNA 3",
+        "2024",
+        "2615",
+        "256",
+        "6.0",
+        "1000",
+        "2.62"
+      ],
+      [
+        "AMD Instinct MI355X",
+        "AMD",
+        "CDNA 4",
+        "2025",
+        "5033",
+        "288",
+        "8.0",
+        "1400",
+        "3.6"
+      ],
+      [
+        "Google TPU v5p",
+        "Google",
+        "TPU v5",
+        "2023",
+        "459",
+        "95",
+        "2.77",
+        "450",
+        "1.02"
+      ],
+      [
+        "Google TPU v6e (Trillium)",
+        "Google",
+        "TPU v6",
+        "2024",
+        "N/D",
+        "32",
+        "1.64",
+        "N/D",
+        "N/D"
+      ],
+      [
+        "Google TPU Ironwood",
+        "Google",
+        "TPU v7-class",
+        "2025",
+        "4614",
+        "192",
+        "7.37",
+        "N/D",
+        "N/D"
+      ]
+    ],
+    "source": "Sources: NVIDIA [S37], AMD [S38], Google Cloud [S39]. N/D = Not disclosed. TDP is thermal rating, not measured load."
+  },
+  "T08_energy_sensitivity": {
+    "caption": "Table 8: Hypothetical 50 MW IT-Load AI Data Centre Annual Energy & Emissions Sensitivity",
+    "headers": [
+      "Utilisation",
+      "Avg IT Load",
+      "PUE",
+      "Avg Facility",
+      "Annual MWh",
+      "Annual GWh",
+      "Est. CO\u2082e*"
+    ],
+    "rows": [
+      [
+        "50%",
+        "25.0 MW",
+        "1.10",
+        "27.50 MW",
+        "240,900",
+        "240.9",
+        "91.5 kt"
+      ],
+      [
+        "50%",
+        "25.0 MW",
+        "1.25",
+        "31.25 MW",
+        "273,750",
+        "273.8",
+        "104.0 kt"
+      ],
+      [
+        "50%",
+        "25.0 MW",
+        "1.40",
+        "35.00 MW",
+        "306,600",
+        "306.6",
+        "116.5 kt"
+      ],
+      [
+        "50%",
+        "25.0 MW",
+        "1.55",
+        "38.75 MW",
+        "339,450",
+        "339.4",
+        "129.0 kt"
+      ],
+      [
+        "75%",
+        "37.5 MW",
+        "1.10",
+        "41.25 MW",
+        "361,350",
+        "361.4",
+        "137.3 kt"
+      ],
+      [
+        "75%",
+        "37.5 MW",
+        "1.25",
+        "46.88 MW",
+        "410,625",
+        "410.6",
+        "156.0 kt"
+      ],
+      [
+        "75%",
+        "37.5 MW",
+        "1.40",
+        "52.50 MW",
+        "459,900",
+        "459.9",
+        "174.8 kt"
+      ],
+      [
+        "75%",
+        "37.5 MW",
+        "1.55",
+        "58.12 MW",
+        "509,175",
+        "509.2",
+        "193.5 kt"
+      ],
+      [
+        "95%",
+        "47.5 MW",
+        "1.10",
+        "52.25 MW",
+        "457,710",
+        "457.7",
+        "173.9 kt"
+      ],
+      [
+        "95%",
+        "47.5 MW",
+        "1.25",
+        "59.38 MW",
+        "520,125",
+        "520.1",
+        "197.6 kt"
+      ],
+      [
+        "95%",
+        "47.5 MW",
+        "1.40",
+        "66.50 MW",
+        "582,540",
+        "582.5",
+        "221.4 kt"
+      ],
+      [
+        "95%",
+        "47.5 MW",
+        "1.55",
+        "73.62 MW",
+        "644,955",
+        "645.0",
+        "245.1 kt"
+      ]
+    ],
+    "source": "Hypothetical engineering calculation (8,760 h/yr). *Illustrative grid intensity = 380 kg CO\u2082e/MWh."
+  },
+  "T09_regional_comparison": {
+    "caption": "Table 9: Regional AI Development, Corporate Adoption and Readiness Indicators (2026)",
+    "headers": [
+      "Region / Economy",
+      "Est. Frontier Share",
+      "Corp. Adoption",
+      "IMF Readiness",
+      "Primary Structural Driver"
+    ],
+    "rows": [
+      [
+        "United States",
+        "62%",
+        "78%",
+        "High (0.77)",
+        "Frontier labs, hyperscale compute & venture capital"
+      ],
+      [
+        "China",
+        "22%",
+        "65%",
+        "Upper-Mid (0.64)",
+        "Open-weight MoE innovation (DeepSeek, Qwen, Moonshot)"
+      ],
+      [
+        "European Union",
+        "8%",
+        "54%",
+        "High (0.72)",
+        "Mistral AI, industrial robotics & EU AI Act governance"
+      ],
+      [
+        "Singapore",
+        "2%",
+        "74%",
+        "Very High (0.80)",
+        "Regional AI hub, talent density & JS-SEZ spillover"
+      ],
+      [
+        "Malaysia",
+        "1%",
+        "38%",
+        "Upper-Mid (0.63)",
+        "Johor DC hub (~80% national capacity), NAIO & E&E exports"
+      ],
+      [
+        "Rest of World",
+        "5%",
+        "31%",
+        "Mixed (0.45)",
+        "Cloud API access, emerging sovereign AI initiatives"
+      ]
+    ],
+    "source": "Sources: Stanford AI Index [S28], IMF AI Preparedness Index [S42], Malaysia NAIO / Ministry of Digital [S44]."
+  },
+  "T10_scenarios_2030": {
+    "caption": "Table 10: Three Alternative AI Development Scenarios for 2027\u20132030 (Explicitly Forecasted)",
+    "headers": [
+      "Scenario",
+      "Core Assumptions",
+      "2030 DC Power",
+      "Enterprise Capability",
+      "Primary Risk / Uncertainty"
+    ],
+    "rows": [
+      [
+        "Conservative",
+        "Pre-training data/energy limits bite; slower enterprise ROI",
+        "780 TWh",
+        "Gradual copilot integration",
+        "Grid & regulatory delays"
+      ],
+      [
+        "Moderate (Base)",
+        "Continued test-time RL scaling; IEA base DC growth (~15%/yr)",
+        "945 TWh",
+        "Mainstream coding & ops agents",
+        "Inference cost vs. reasoning depth"
+      ],
+      [
+        "Accelerated",
+        "Breakthrough algorithmic efficiency + autonomous R&D loops",
+        "1,360 TWh",
+        "Broad multi-agent enterprise workflows",
+        "Safety verification & grid strain"
+      ]
+    ],
+    "source": "Author scenario synthesis grounded in IEA [S40], Epoch AI [S30] and OECD [S42]. Forecasts separated from observed data."
+  },
+  "T11_recommendations": {
+    "caption": "Table 11: Evidence-Based AI Model Recommendations by User Profile (December 2026)",
+    "headers": [
+      "User Profile",
+      "Primary Recommendation",
+      "Alternative / Specialist",
+      "Key Selection Rationale"
+    ],
+    "rows": [
+      [
+        "Engineering Students",
+        "Gemini 3 Flash / DeepSeek-V4.1 Flash",
+        "Phi-4 (14.7B) local",
+        "Low cost (<RM 5/mo API), strong STEM & math"
+      ],
+      [
+        "Software Developers",
+        "Claude Sonnet 5.6 / DeepSeek-V4 Pro",
+        "Claude Opus 5.6 (hard bugs)",
+        "Top SWE-bench & cost-efficient daily iteration"
+      ],
+      [
+        "Autonomous Coding Agents",
+        "DeepSeek-V4 Pro / Claude Sonnet 5.6",
+        "GPT-5.6 Sol + prompt caching",
+        "96%+ SWE-bench with 60\u201390% cache savings"
+      ],
+      [
+        "Scientific Research",
+        "GPT-6.3 Astra / Claude Fable 5.2",
+        "Gemini 3.1 Pro (2M context)",
+        "95\u201397% GPQA Diamond & 94% SimpleQA Verified"
+      ],
+      [
+        "Local / On-Premises",
+        "Qwen3-235B-A22B / Llama 4 Scout",
+        "Phi-4 14.7B / Mistral Small 4",
+        "Apache 2.0 / MIT weights, full data sovereignty"
+      ],
+      [
+        "Enterprise RAG & Ops",
+        "Claude Sonnet 5.6 / Mistral Large 3",
+        "Cohere Command A / Nova Pro",
+        "Long context, structured output, EU/regional compliance"
+      ]
+    ],
+    "source": "Synthesised from verified December 2026 benchmark, pricing and licensing datasets [S12\u2013S36]."
+  }
+}

@@ -1,0 +1,18 @@
+category,benchmark,version,models_evaluated,leader_model,leader_score,metric,median_score,min_score
+Agentic Capabilities,OSWorld-Verified,v2 Verified,2,Claude Fable 5.2,82.8,Task Success (%),82.3,81.8
+Composite Independent,Artificial Analysis Index,v5.1,12,Claude Opus 5.6,65.0,Index Score (0-100),56.0,46.5
+Factual Reliability,SimpleQA Verified,Epoch Verified,3,Claude Fable 5.2,94.0,Accuracy (%),89.1,78.9
+General Knowledge,MMLU,5-shot,2,Grok 3,86.5,Accuracy (%),86.45,86.4
+General Reasoning,ARC-AGI-2,v2 Public Eval,3,GPT-6.3 Astra,95.8,Accuracy (%),31.1,4.9
+General Reasoning,Humanity's Last Exam,Full Multimodal,3,GPT-6.3 Astra,54.8,Accuracy (%),53.8,46.5
+Human Preference,LMArena Chatbot Arena,Overall Text,7,Claude Opus 5.6,1535.0,Bradley-Terry Elo,1462.0,1398.0
+Long-Context,RULER,128K Context,4,Gemini 3.1 Pro,95.2,Accuracy (%),93.95,91.0
+Mathematics,AIME 2024,2024,2,DeepSeek-R1,79.8,Accuracy (%),79.5,79.2
+Mathematics,AIME 2025,2025,3,Kimi K2 Thinking,100.0,Accuracy (%),100.0,100.0
+Mathematics,AIME 2025,2025 (Tool-Assisted),1,OpenAI o4-mini,99.5,Accuracy (%),99.5,99.5
+Mathematics,MATH-500,v1.0,1,DeepSeek-R1,97.3,Accuracy (%),97.3,97.3
+Multimodal,MMMU-Pro,10-Option Vision,3,GPT-5.6 Sol,85.8,Accuracy (%),84.1,83.9
+Multimodal,Video-MME,Long (No Subtitles),1,GPT-4.1,72.0,Accuracy (%),72.0,72.0
+Scientific Reasoning,GPQA Diamond,v1.0,8,GPT-6.3 Astra,97.0,Accuracy (%),83.0,53.6
+Software Engineering,SWE-bench Verified,v1.0,7,Gemini 3 Flash,78.0,Resolved (%),59.6,49.0
+Software Engineering,SWE-bench Verified,v1.0 (Mini-SWE-agent),4,Claude Opus 5.6,97.0,Resolved (%),96.3,95.6

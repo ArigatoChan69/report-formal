@@ -1,0 +1,37 @@
+# Executive Summary
+
+Between June 2017 and December 2026, artificial intelligence transitioned from narrow statistical pattern recognition into general-purpose computational systems capable of graduate-level scientific reasoning, repository-scale software engineering, multimodal comprehension and autonomous tool execution [1], [28], [33]. This independent technical research report examines that nine-year trajectory using a verified dataset of 42 individually identifiable foundation model versions across 13 major organisations, 66 protocol-separated benchmark observations spanning 15 evaluation suites, 30 commercial and hosted open-weight API pricing schedules, 10 enterprise AI accelerators and 45 primary sources audited up to the research cut-off date of 26 December 2026.
+
+Three structural shifts define the state of artificial intelligence at the end of 2026. First, the primary axis of capability scaling has expanded beyond pre-training compute alone—which Epoch AI tracks as growing roughly fivefold per year since 2020 (a 5.2-month doubling interval) [30]—to reinforcement learning for test-time reasoning [9], [18]. Models equipped with adaptive reasoning effort controls now allocate variable compute per query, pushing GPQA Diamond accuracy to 95.4%–97.0% [12], [16] and SWE-bench Verified resolution rates to 95.6%–97.0% under standardised bash-only harnesses [33]. Second, the performance margin between proprietary frontier systems and open-weight mixture-of-experts (MoE) architectures has narrowed sharply. Open-weight releases including DeepSeek-V4 Pro, DeepSeek-R1, Qwen3-235B-A22B, Qwen3.8-Max, Llama 4 Maverick, Mistral Large 3 and Kimi K2 Thinking now match or approach leading proprietary systems across coding, mathematics and human preference while permitting local deployment and enterprise data sovereignty [18]–[22], [27], [32]. Third, token-level inference prices have collapsed even as aggregate infrastructure electricity demand has risen steeply. API input costs for frontier-class capability fell by more than 90% between March 2023 ($30.00 per million input tokens for GPT-4) and December 2026 ($1.25–$4.00 per million input tokens across GPT-5, DeepSeek-V4 Pro, Gemini 3 Pro and Claude 5.6), while Stanford HAI documents a more than 280-fold cost reduction for GPT-3.5-equivalent performance [7], [12], [14], [28]. Conversely, the International Energy Agency (IEA) estimates that global data centre electricity consumption reached approximately 415 TWh in 2024 (1.5% of global demand) and projects a base-case expansion to 945 TWh by 2030, corresponding to a 14.7% compound annual growth rate [40].
+
+Despite rapid benchmark progress, substantive technical and operational limitations remain unresolved. On Humanity's Last Exam—a 2,500-question multidisciplinary multimodal evaluation—top verified accuracy stands at 46.5%–54.8% [35], demonstrating persistent gaps in deep domain synthesis. Hidden reasoning tokens billed at output rates can multiply effective task costs for high-effort queries [9], [12]. Meanwhile, McKinsey global survey data indicate that while 88% of organisations use AI in at least one function, only 44% have scaled deployments across multiple business units and just 6% report material EBIT impact above 5% [41]. In Southeast Asia, Malaysia has emerged as a pivotal regional compute hub—with Johor capturing roughly 80% of national data centre capacity under a 30% renewable energy mandate—while Malaysian corporate AI adoption reached approximately 38% by mid-2026 under the National AI Action Plan (2026–2030) [44].
+
+## Key Findings
+
+[[CALLOUT:Principal Quantitative Findings (Verified Cut-off: 26 December 2026)|1. Compute & Capabilities: Frontier training compute has grown ~5x/year since 2020 [30], crossing 10^27 FLOPs in 2026. Legacy benchmarks (MMLU, MATH-500, AIME 2025, static SWE-bench Verified) have reached near-saturation (95–100%), while Humanity's Last Exam remains at 46.5%–54.8% [33], [35].
+2. Open-Weight Convergence: DeepSeek-V4 Pro (96.4% SWE-bench Verified under Mini-SWE-agent; 1,462 LMArena Elo) and Qwen3.8-Max narrow the proprietary frontier gap at significantly lower blended API costs [19], [21], [32], [33].
+3. Inference Economics (USD & MYR): Using the Bank Negara Malaysia official reference rate of 4.1515 MYR/USD (24 December 2026) [43], an illustrative software developer workload (10M input / 2M output tokens/month) costs $3.60 (RM 15) on DeepSeek-V4.1 Flash, $8.50 (RM 35) on Gemini 3 Flash, $40.00 (RM 166) on Claude Sonnet 5.6 and $80.00 (RM 332) on Claude Opus 5.6 before prompt caching discounts.
+4. Infrastructure & Energy: Dense FP8 accelerator throughput more than doubled from NVIDIA H100 (1,979 TFLOPS, 700 W) to B200 (4,500 TFLOPS, 1,000 W) and AMD MI355X (5,033 TFLOPS, 1,400 W) [37], [38]. A hypothetical 50 MW IT-load AI facility operating at 75% utilisation and PUE 1.25 consumes 410,625 MWh/year (410.6 GWh).
+5. Governance & Enterprise Reality: General application of the EU AI Act entered force on 2 August 2026, followed by mandatory synthetic-content watermarking deadlines on 2 December 2026 [45]. Enterprise value capture remains constrained by integration maturity, verification reliability and workforce readiness [41], [42].]]
+
+## Abbreviations and Terminology
+
+- **AGI**: Artificial General Intelligence — hypothetical systems matching or exceeding broad human cognitive adaptability across unfamiliar domains.
+- **API**: Application Programming Interface — programmatic network endpoint for model inference billed per token.
+- **BNM**: Bank Negara Malaysia — Central Bank of Malaysia, source of the verified USD/MYR reference rate (4.1515 on 24 December 2026) [43].
+- **CAGR**: Compound Annual Growth Rate — geometric annualised growth rate over a multi-year period.
+- **CoT**: Chain-of-Thought — intermediate reasoning tokens generated before a final output.
+- **FLOPs**: Floating-Point Operations — unit of computational work used to quantify model training and inference scale.
+- **GPAI**: General-Purpose Artificial Intelligence — regulatory category defined under the EU AI Act [45].
+- **HBM**: High Bandwidth Memory — stacked DRAM integrated onto AI accelerators (HBM3, HBM3e).
+- **IEA**: International Energy Agency — intergovernmental energy analysis organisation [40].
+- **LLM**: Large Language Model — neural network trained on large corpora to model and generate language and multimodal tokens.
+- **MoE**: Mixture-of-Experts — sparse neural architecture activating only a subset of parameter experts per token.
+- **MYR**: Malaysian Ringgit (RM) — national currency of Malaysia.
+- **N/A / N/D / N/V**: Missing-data codes used strictly throughout this report: **N/A** (Not applicable), **N/D** (Not disclosed by developer), **N/V** (Not independently verified under a compatible protocol).
+- **NAIO**: National AI Office (Malaysia), transitioning operational execution to AI Malaysia Bhd [44].
+- **PUE**: Power Usage Effectiveness — ratio of total data centre facility energy to IT equipment energy.
+- **RAG**: Retrieval-Augmented Generation — grounding model outputs via external document retrieval.
+- **RLHF**: Reinforcement Learning from Human Feedback — post-training alignment technique [6].
+- **TDP / TBP**: Thermal Design Power / Total Board Power — maximum rated heat dissipation ceiling of an accelerator, distinct from measured average operating power.
+- **TTFT**: Time to First Token — latency between request submission and receipt of the first streamed output token.

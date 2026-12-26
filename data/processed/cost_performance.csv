@@ -1,0 +1,11 @@
+model_id,model_name,aa_index,model_name_p,developer,status,effective_date,input_usd_1m,output_usd_1m,cached_input_usd_1m,batch_discount_pct,throughput_tps,ttft_sec,open_weight,source_id,blended_usd_1m,input_myr_1m,output_myr_1m,blended_myr_1m,value_score_per_usd,is_pareto_optimal
+deepseek-v4.1-flash,DeepSeek-V4.1 Flash,49.0,DeepSeek-V4.1 Flash,DeepSeek,Current,2026-10-20,0.2,0.8,0.02,50,225,0.45,Yes,S19,0.35,0.8303,3.3212,1.453,140.0,True
+mistral-large-3,Mistral Large 3,46.5,Mistral Large 3,Mistral AI,Current,2026-03-15,0.5,1.5,N/D,50,115,0.65,Yes,S22,0.75,2.0758,6.2273,3.1136,62.0,False
+gemini-3-flash,Gemini 3 Flash,52.5,Gemini 3 Flash,Google DeepMind,Current,2025-12-12,0.35,2.5,0.0875,50,290,0.38,No,S16,0.8875,1.453,10.3788,3.6845,59.15,True
+deepseek-v4-pro-0813,DeepSeek-V4 Pro,56.2,DeepSeek-V4 Pro,DeepSeek,Current,2026-08-13,1.5,3.6,0.15,50,86,4.1,Yes,S19,2.025,6.2273,14.9454,8.4068,27.75,True
+grok-4.6,Grok 4.6,55.8,Grok 4.6,xAI,Current,2026-07-22,1.75,5.0,0.5,0,102,4.8,No,S23,2.5625,7.2651,20.7575,10.6382,21.78,False
+qwen3.8-max,Qwen3.8-Max,54.8,Qwen3.8-Max,Alibaba Qwen,Current,2026-08-18,2.0,6.0,0.25,50,94,2.4,Yes,S21,3.0,8.303,24.909,12.4545,18.27,False
+gpt-5-2025-08-07,GPT-5,54.0,GPT-5,OpenAI,Active,2025-08-07,1.25,10.0,0.125,50,105,4.5,No,S12,3.4375,5.1894,41.515,14.2708,15.71,False
+claude-sonnet-5-6,Claude Sonnet 5.6,58.5,Claude Sonnet 5.6,Anthropic,Current,2026-12-21,2.0,10.0,0.2,50,96,1.8,No,S14,4.0,8.303,41.515,16.606,14.62,True
+gpt-6.3-astra,GPT-6.3 Astra,61.8,GPT-6.3 Astra,OpenAI,Current,2026-11-12,2.5,12.0,0.25,50,92,8.5,No,S12,4.875,10.3788,49.818,20.2386,12.68,True
+claude-opus-5-6,Claude Opus 5.6,65.0,Claude Opus 5.6,Anthropic,Current,2026-12-21,4.0,20.0,0.4,50,68,5.4,No,S14,8.0,16.606,83.03,33.212,8.12,True

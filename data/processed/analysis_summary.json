@@ -1,0 +1,16 @@
+{
+  "total_models": 42,
+  "open_weight_models": 13,
+  "proprietary_models": 29,
+  "total_benchmark_obs": 66,
+  "benchmark_suites": 15,
+  "pareto_models": [
+    "DeepSeek-V4.1 Flash",
+    "Gemini 3 Flash",
+    "DeepSeek-V4 Pro",
+    "Claude Sonnet 5.6",
+    "GPT-6.3 Astra",
+    "Claude Opus 5.6"
+  ],
+  "composite_ranked_models": 12
+}

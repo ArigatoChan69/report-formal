@@ -1,0 +1,57 @@
+scenario_key,scenario_label,monthly_input_tokens,monthly_output_tokens,cache_hit_ratio,model_id,model_name,developer,monthly_usd_standard,monthly_myr_standard,monthly_usd_cached,monthly_myr_cached,annual_usd_standard,annual_myr_standard
+student,Scenario A — University Student,1000000,200000,0.2,o4-mini-2025-04-16,OpenAI o4-mini,OpenAI,1.98,8.22,1.82,7.53,23.76,98.64
+student,Scenario A — University Student,1000000,200000,0.2,gpt-5-2025-08-07,GPT-5,OpenAI,3.25,13.49,3.02,12.56,39.0,161.91
+student,Scenario A — University Student,1000000,200000,0.2,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,4.9,20.34,4.45,18.47,58.8,244.11
+student,Scenario A — University Student,1000000,200000,0.2,claude-haiku-5-5,Claude Haiku 5.5,Anthropic,0.2,0.83,0.18,0.76,2.4,9.96
+student,Scenario A — University Student,1000000,200000,0.2,claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,4.0,16.61,3.64,15.11,48.0,199.27
+student,Scenario A — University Student,1000000,200000,0.2,claude-opus-5-6,Claude Opus 5.6,Anthropic,8.0,33.21,7.28,30.22,96.0,398.54
+student,Scenario A — University Student,1000000,200000,0.2,gemini-3-pro,Gemini 3 Pro,Google DeepMind,4.4,18.27,4.1,17.02,52.8,219.2
+student,Scenario A — University Student,1000000,200000,0.2,gemini-3-flash,Gemini 3 Flash,Google DeepMind,0.85,3.53,0.8,3.31,10.2,42.35
+student,Scenario A — University Student,1000000,200000,0.2,deepseek-v4-pro-0813,DeepSeek-V4 Pro,DeepSeek,2.22,9.22,1.95,8.1,26.64,110.6
+student,Scenario A — University Student,1000000,200000,0.2,deepseek-v4.1-flash,DeepSeek-V4.1 Flash,DeepSeek,0.36,1.49,0.32,1.35,4.32,17.93
+student,Scenario A — University Student,1000000,200000,0.2,llama-4-maverick-17b-128e,Llama 4 Maverick (Hosted),Meta,0.37,1.54,0.37,1.54,4.44,18.43
+student,Scenario A — University Student,1000000,200000,0.2,qwen3.8-max,Qwen3.8-Max,Alibaba Qwen,3.2,13.28,2.85,11.83,38.4,159.42
+student,Scenario A — University Student,1000000,200000,0.2,mistral-large-3,Mistral Large 3,Mistral AI,0.8,3.32,0.8,3.32,9.6,39.85
+student,Scenario A — University Student,1000000,200000,0.2,grok-4.6,Grok 4.6,xAI,2.75,11.42,2.5,10.38,33.0,137.0
+developer,Scenario B — Software Developer,10000000,2000000,0.4,o4-mini-2025-04-16,OpenAI o4-mini,OpenAI,19.8,82.2,16.5,68.5,237.6,986.4
+developer,Scenario B — Software Developer,10000000,2000000,0.4,gpt-5-2025-08-07,GPT-5,OpenAI,32.5,134.92,28.0,116.24,390.0,1619.09
+developer,Scenario B — Software Developer,10000000,2000000,0.4,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,49.0,203.42,40.0,166.06,588.0,2441.08
+developer,Scenario B — Software Developer,10000000,2000000,0.4,claude-haiku-5-5,Claude Haiku 5.5,Anthropic,2.0,8.3,1.64,6.81,24.0,99.64
+developer,Scenario B — Software Developer,10000000,2000000,0.4,claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,40.0,166.06,32.8,136.17,480.0,1992.72
+developer,Scenario B — Software Developer,10000000,2000000,0.4,claude-opus-5-6,Claude Opus 5.6,Anthropic,80.0,332.12,65.6,272.34,960.0,3985.44
+developer,Scenario B — Software Developer,10000000,2000000,0.4,gemini-3-pro,Gemini 3 Pro,Google DeepMind,44.0,182.67,38.0,157.76,528.0,2191.99
+developer,Scenario B — Software Developer,10000000,2000000,0.4,gemini-3-flash,Gemini 3 Flash,Google DeepMind,8.5,35.29,7.45,30.93,102.0,423.45
+developer,Scenario B — Software Developer,10000000,2000000,0.4,deepseek-v4-pro-0813,DeepSeek-V4 Pro,DeepSeek,22.2,92.16,16.8,69.75,266.4,1105.96
+developer,Scenario B — Software Developer,10000000,2000000,0.4,deepseek-v4.1-flash,DeepSeek-V4.1 Flash,DeepSeek,3.6,14.95,2.88,11.96,43.2,179.34
+developer,Scenario B — Software Developer,10000000,2000000,0.4,llama-4-maverick-17b-128e,Llama 4 Maverick (Hosted),Meta,3.7,15.36,3.7,15.36,44.4,184.33
+developer,Scenario B — Software Developer,10000000,2000000,0.4,qwen3.8-max,Qwen3.8-Max,Alibaba Qwen,32.0,132.85,25.0,103.79,384.0,1594.18
+developer,Scenario B — Software Developer,10000000,2000000,0.4,mistral-large-3,Mistral Large 3,Mistral AI,8.0,33.21,8.0,33.21,96.0,398.54
+developer,Scenario B — Software Developer,10000000,2000000,0.4,grok-4.6,Grok 4.6,xAI,27.5,114.17,22.5,93.41,330.0,1370.0
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,o4-mini-2025-04-16,OpenAI o4-mini,OpenAI,99.0,411.0,74.25,308.25,1188.0,4931.98
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,gpt-5-2025-08-07,GPT-5,OpenAI,162.5,674.62,128.75,534.51,1950.0,8095.43
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,245.0,1017.12,177.5,736.89,2940.0,12205.41
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,claude-haiku-5-5,Claude Haiku 5.5,Anthropic,10.0,41.52,7.3,30.31,120.0,498.18
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,200.0,830.3,146.0,606.12,2400.0,9963.6
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,claude-opus-5-6,Claude Opus 5.6,Anthropic,400.0,1660.6,292.0,1212.24,4800.0,19927.2
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,gemini-3-pro,Gemini 3 Pro,Google DeepMind,220.0,913.33,175.0,726.51,2640.0,10959.96
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,gemini-3-flash,Gemini 3 Flash,Google DeepMind,42.5,176.44,34.62,143.75,510.0,2117.27
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,deepseek-v4-pro-0813,DeepSeek-V4 Pro,DeepSeek,111.0,460.82,70.5,292.68,1332.0,5529.8
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,deepseek-v4.1-flash,DeepSeek-V4.1 Flash,DeepSeek,18.0,74.73,12.6,52.31,216.0,896.72
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,llama-4-maverick-17b-128e,Llama 4 Maverick (Hosted),Meta,18.5,76.8,18.5,76.8,222.0,921.63
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,qwen3.8-max,Qwen3.8-Max,Alibaba Qwen,160.0,664.24,107.5,446.29,1920.0,7970.88
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,mistral-large-3,Mistral Large 3,Mistral AI,40.0,166.06,40.0,166.06,480.0,1992.72
+coding_agent,Scenario C — Autonomous Coding Agent,50000000,10000000,0.6,grok-4.6,Grok 4.6,xAI,137.5,570.83,100.0,415.15,1650.0,6849.98
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,o4-mini-2025-04-16,OpenAI o4-mini,OpenAI,198.0,822.0,169.12,702.12,2376.0,9863.96
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,gpt-5-2025-08-07,GPT-5,OpenAI,325.0,1349.24,285.62,1185.77,3900.0,16190.85
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,490.0,2034.24,411.25,1707.3,5880.0,24410.82
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,claude-haiku-5-5,Claude Haiku 5.5,Anthropic,20.0,83.03,16.85,69.95,240.0,996.36
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,400.0,1660.6,337.0,1399.06,4800.0,19927.2
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,claude-opus-5-6,Claude Opus 5.6,Anthropic,800.0,3321.2,674.0,2798.11,9600.0,39854.4
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,gemini-3-pro,Gemini 3 Pro,Google DeepMind,440.0,1826.66,387.5,1608.71,5280.0,21919.92
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,gemini-3-flash,Gemini 3 Flash,Google DeepMind,85.0,352.88,75.81,314.74,1020.0,4234.53
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,deepseek-v4-pro-0813,DeepSeek-V4 Pro,DeepSeek,222.0,921.63,174.75,725.47,2664.0,11059.6
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,deepseek-v4.1-flash,DeepSeek-V4.1 Flash,DeepSeek,36.0,149.45,29.7,123.3,432.0,1793.45
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,llama-4-maverick-17b-128e,Llama 4 Maverick (Hosted),Meta,37.0,153.61,37.0,153.61,444.0,1843.27
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,qwen3.8-max,Qwen3.8-Max,Alibaba Qwen,320.0,1328.48,258.75,1074.2,3840.0,15941.76
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,mistral-large-3,Mistral Large 3,Mistral AI,80.0,332.12,80.0,332.12,960.0,3985.44
+small_enterprise,Scenario D — Small Enterprise,100000000,20000000,0.35,grok-4.6,Grok 4.6,xAI,275.0,1141.66,231.25,960.03,3300.0,13699.95
